@@ -15,3 +15,409 @@ from what the extension uses (`upcoming-changes.json`), overdue and due within
 ## 2026-10-27T21:40:05Z
 
 Baseline snapshot: 1839 types, 5 directives.
+
+## 2026-12-01T06:45:00Z
+
+113 change(s): 81 added, 0 removed, 32 changed. 23 touch what gh-agile uses.
+
+### Touches what gh-agile uses
+
+- added field `Issue.status` -- PlanningStatus -- "The status of this issue, or null when it has none or issue statuses aren't available in the repository. Issue statuses are in public previ…"
+- added field `Issue.viewerCanSetStatus` -- Boolean! -- "Whether the viewer can set this issue's status. Issue statuses are in public preview and subject to change. They're rolling out gradually, …"
+- changed type `Node` -- possibleTypes: ['AddedToMergeQueueEvent', 'AddedToProjectEvent', 'AddedToProjectV2Event', 'AddedToStackEvent', 'App', 'AssignedEvent', 'AutoMergeDisabledEvent', 'AutoMergeEnabledEvent', 'AutoRebaseEnabledEvent', 'AutoSquashEnabledEvent', 'AutomaticBaseChangeFailedEvent', 'AutomaticBaseChangeSucceededEvent', 'BaseRefChangedEvent', 'BaseRefDeletedEvent', 'BaseRefForcePushedEvent', 'Blob', 'BlockedByAddedEvent', 'BlockedByRemovedEvent', 'BlockingAddedEvent', 'BlockingRemovedEvent', 'Bot', 'BranchProtectionRule', 'BypassForcePushAllowance', 'BypassPullRequestAllowance', 'CWE', 'CheckRun', 'CheckSuite', 'ClosedEvent', 'CodeOfConduct', 'CommentDeletedEvent', 'Commit', 'CommitComment', 'CommitCommentThread', 'Comparison', 'ConnectedEvent', 'ConvertToDraftEvent', 'ConvertedFromDraftEvent', 'ConvertedNoteToIssueEvent', 'ConvertedToDiscussionEvent', 'CrossReferencedEvent', 'DemilestonedEvent', 'DependencyGraphManifest', 'DeployKey', 'DeployedEvent', 'Deployment', 'DeploymentEnvironmentChangedEvent', 'DeploymentReview', 'DeploymentStatus', 'DisconnectedEvent', 'Discussion', 'DiscussionCategory', 'DiscussionComment', 'DiscussionPoll', 'DiscussionPollOption', 'DraftIssue', 'Enterprise', 'EnterpriseAdministratorInvitation', 'EnterpriseIdentityProvider', 'EnterpriseMemberInvitation', 'EnterpriseRepositoryInfo', 'EnterpriseServerInstallation', 'EnterpriseServerUserAccount', 'EnterpriseServerUserAccountEmail', 'EnterpriseServerUserAccountsUpload', 'EnterpriseTeam', 'EnterpriseUserAccount', 'Environment', 'ExternalIdentity', 'Gist', 'GistComment', 'HeadRefDeletedEvent', 'HeadRefForcePushedEvent', 'HeadRefRestoredEvent', 'IpAllowListEntry', 'Issue', 'IssueComment', 'IssueCommentPinnedEvent', 'IssueCommentUnpinnedEvent', 'IssueFieldAddedEvent', 'IssueFieldChangedEvent', 'IssueFieldDate', 'IssueFieldDateValue', 'IssueFieldMultiSelect', 'IssueFieldMultiSelectValue', 'IssueFieldNumber', 'IssueFieldNumberValue', 'IssueFieldRemovedEvent', 'IssueFieldSingleSelect', 'IssueFieldSingleSelectOption', 'IssueFieldSingleSelectValue', 'IssueFieldText', 'IssueFieldTextValue', 'IssueType', 'IssueTypeAddedEvent', 'IssueTypeChangedEvent', 'IssueTypeRemovedEvent', 'Label', 'LabeledEvent', 'Language', 'License', 'LinkedBranch', 'LockedEvent', 'Mannequin', 'MarkedAsDuplicateEvent', 'MarketplaceCategory', 'MarketplaceListing', 'MemberFeatureRequestNotification', 'MembersCanDeleteReposClearAuditEntry', 'MembersCanDeleteReposDisableAuditEntry', 'MembersCanDeleteReposEnableAuditEntry', 'MentionedEvent', 'MergeQueue', 'MergeQueueEntry', 'MergedEvent', 'MigrationSource', 'Milestone', 'MilestonedEvent', 'MovedColumnsInProjectEvent', 'OIDCProvider', 'OauthApplicationCreateAuditEntry', 'OrgAddBillingManagerAuditEntry', 'OrgAddMemberAuditEntry', 'OrgBlockUserAuditEntry', 'OrgConfigDisableCollaboratorsOnlyAuditEntry', 'OrgConfigEnableCollaboratorsOnlyAuditEntry', 'OrgCreateAuditEntry', 'OrgDisableOauthAppRestrictionsAuditEntry', 'OrgDisableSamlAuditEntry', 'OrgDisableTwoFactorRequirementAuditEntry', 'OrgEnableOauthAppRestrictionsAuditEntry', 'OrgEnableSamlAuditEntry', 'OrgEnableTwoFactorRequirementAuditEntry', 'OrgInviteMemberAuditEntry', 'OrgInviteToBusinessAuditEntry', 'OrgOauthAppAccessApprovedAuditEntry', 'OrgOauthAppAccessBlockedAuditEntry', 'OrgOauthAppAccessDeniedAuditEntry', 'OrgOauthAppAccessRequestedAuditEntry', 'OrgOauthAppAccessUnblockedAuditEntry', 'OrgRemoveBillingManagerAuditEntry', 'OrgRemoveMemberAuditEntry', 'OrgRemoveOutsideCollaboratorAuditEntry', 'OrgRestoreMemberAuditEntry', 'OrgUnblockUserAuditEntry', 'OrgUpdateDefaultRepositoryPermissionAuditEntry', 'OrgUpdateMemberAuditEntry', 'OrgUpdateMemberRepositoryCreationPermissionAuditEntry', 'OrgUpdateMemberRepositoryInvitationPermissionAuditEntry', 'Organization', 'OrganizationIdentityProvider', 'OrganizationInvitation', 'OrganizationMigration', 'Package', 'PackageFile', 'PackageTag', 'PackageVersion', 'ParentIssueAddedEvent', 'ParentIssueRemovedEvent', 'PendingAssigneeSuggestion', 'PendingCloseSuggestion', 'PendingFieldSuggestion', 'PendingLabelSuggestion', 'PendingTypeSuggestion', 'PinnedDiscussion', 'PinnedEnvironment', 'PinnedEvent', 'PinnedIssue', 'PinnedIssueComment', 'PrivateRepositoryForkingDisableAuditEntry', 'PrivateRepositoryForkingEnableAuditEntry', 'Project', 'ProjectCard', 'ProjectColumn', 'ProjectV2', 'ProjectV2Field', 'ProjectV2Item', 'ProjectV2ItemFieldDateValue', 'ProjectV2ItemFieldIterationValue', 'ProjectV2ItemFieldMultiSelectValue', 'ProjectV2ItemFieldNumberValue', 'ProjectV2ItemFieldSingleSelectValue', 'ProjectV2ItemFieldTextValue', 'ProjectV2ItemStatusChangedEvent', 'ProjectV2IterationField', 'ProjectV2MultiSelectField', 'ProjectV2SingleSelectField', 'ProjectV2StatusUpdate', 'ProjectV2View', 'ProjectV2Workflow', 'PublicKey', 'PullRequest', 'PullRequestCommit', 'PullRequestCommitCommentThread', 'PullRequestReview', 'PullRequestReviewComment', 'PullRequestReviewThread', 'PullRequestStack', 'PullRequestStackEntry', 'PullRequestThread', 'Push', 'PushAllowance', 'Query', 'Reaction', 'ReadyForReviewEvent', 'Ref', 'ReferencedEvent', 'Release', 'ReleaseAsset', 'RemovedFromMergeQueueEvent', 'RemovedFromProjectEvent', 'RemovedFromProjectV2Event', 'RemovedFromStackEvent', 'RenamedTitleEvent', 'ReopenedEvent', 'RepoAccessAuditEntry', 'RepoAddMemberAuditEntry', 'RepoAddTopicAuditEntry', 'RepoArchivedAuditEntry', 'RepoChangeMergeSettingAuditEntry', 'RepoConfigDisableAnonymousGitAccessAuditEntry', 'RepoConfigDisableCollaboratorsOnlyAuditEntry', 'RepoConfigDisableContributorsOnlyAuditEntry', 'RepoConfigDisableSockpuppetDisallowedAuditEntry', 'RepoConfigEnableAnonymousGitAccessAuditEntry', 'RepoConfigEnableCollaboratorsOnlyAuditEntry', 'RepoConfigEnableContributorsOnlyAuditEntry', 'RepoConfigEnableSockpuppetDisallowedAuditEntry', 'RepoConfigLockAnonymousGitAccessAuditEntry', 'RepoConfigUnlockAnonymousGitAccessAuditEntry', 'RepoCreateAuditEntry', 'RepoDestroyAuditEntry', 'RepoRemoveMemberAuditEntry', 'RepoRemoveTopicAuditEntry', 'Repository', 'RepositoryCustomProperty', 'RepositoryInvitation', 'RepositoryMigration', 'RepositoryRule', 'RepositoryRuleset', 'RepositoryRulesetBypassActor', 'RepositoryTopic', 'RepositoryVisibilityChangeDisableAuditEntry', 'RepositoryVisibilityChangeEnableAuditEntry', 'RepositoryVulnerabilityAlert', 'ReviewDismissalAllowance', 'ReviewDismissedEvent', 'ReviewRequest', 'ReviewRequestRemovedEvent', 'ReviewRequestedEvent', 'SavedReply', 'SecurityAdvisory', 'SponsorsActivity', 'SponsorsListing', 'SponsorsListingFeaturedItem', 'SponsorsTier', 'Sponsorship', 'SponsorshipNewsletter', 'Status', 'StatusCheckRollup', 'StatusContext', 'SubIssueAddedEvent', 'SubIssueRemovedEvent', 'SubscribedEvent', 'Tag', 'Team', 'TeamAddMemberAuditEntry', 'TeamAddRepositoryAuditEntry', 'TeamChangeParentTeamAuditEntry', 'TeamRemoveMemberAuditEntry', 'TeamRemoveRepositoryAuditEntry', 'Topic', 'TransferredEvent', 'Tree', 'UnassignedEvent', 'UnlabeledEvent', 'UnlockedEvent', 'UnmarkedAsDuplicateEvent', 'UnpinnedEvent', 'UnsubscribedEvent', 'User', 'UserBlockedEvent', 'UserContentEdit', 'UserList', 'UserNamespaceRepository', 'UserStatus', 'VerifiableDomain', 'Workflow', 'WorkflowRun', 'WorkflowRunFile'] -> ['AddedToMergeQueueEvent', 'AddedToProjectEvent', 'AddedToProjectV2Event', 'AddedToStackEvent', 'App', 'AssignedEvent', 'AutoMergeDisabledEvent', 'AutoMergeEnabledEvent', 'AutoRebaseEnabledEvent', 'AutoSquashEnabledEvent', 'AutomaticBaseChangeFailedEvent', 'AutomaticBaseChangeSucceededEvent', 'BaseRefChangedEvent', 'BaseRefDeletedEvent', 'BaseRefForcePushedEvent', 'Blob', 'BlockedByAddedEvent', 'BlockedByRemovedEvent', 'BlockingAddedEvent', 'BlockingRemovedEvent', 'Bot', 'BranchProtectionRule', 'BypassForcePushAllowance', 'BypassPullRequestAllowance', 'CWE', 'CheckRun', 'CheckSuite', 'ClosedEvent', 'CodeOfConduct', 'CommentDeletedEvent', 'Commit', 'CommitComment', 'CommitCommentThread', 'Comparison', 'ConnectedEvent', 'ConvertToDraftEvent', 'ConvertedFromDraftEvent', 'ConvertedNoteToIssueEvent', 'ConvertedToDiscussionEvent', 'CrossReferencedEvent', 'DemilestonedEvent', 'DependencyGraphManifest', 'DeployKey', 'DeployedEvent', 'Deployment', 'DeploymentEnvironmentChangedEvent', 'DeploymentReview', 'DeploymentStatus', 'DisconnectedEvent', 'Discussion', 'DiscussionCategory', 'DiscussionComment', 'DiscussionPoll', 'DiscussionPollOption', 'DraftIssue', 'Enterprise', 'EnterpriseAdministratorInvitation', 'EnterpriseIdentityProvider', 'EnterpriseMemberInvitation', 'EnterpriseRepositoryInfo', 'EnterpriseServerInstallation', 'EnterpriseServerUserAccount', 'EnterpriseServerUserAccountEmail', 'EnterpriseServerUserAccountsUpload', 'EnterpriseTeam', 'EnterpriseUserAccount', 'Environment', 'ExternalIdentity', 'Gist', 'GistComment', 'HeadRefDeletedEvent', 'HeadRefForcePushedEvent', 'HeadRefRestoredEvent', 'IpAllowListEntry', 'Issue', 'IssueComment', 'IssueCommentPinnedEvent', 'IssueCommentUnpinnedEvent', 'IssueFieldAddedEvent', 'IssueFieldChangedEvent', 'IssueFieldDate', 'IssueFieldDateValue', 'IssueFieldMultiSelect', 'IssueFieldMultiSelectValue', 'IssueFieldNumber', 'IssueFieldNumberValue', 'IssueFieldRemovedEvent', 'IssueFieldSingleSelect', 'IssueFieldSingleSelectOption', 'IssueFieldSingleSelectValue', 'IssueFieldText', 'IssueFieldTextValue', 'IssueType', 'IssueTypeAddedEvent', 'IssueTypeChangedEvent', 'IssueTypeRemovedEvent', 'Label', 'LabeledEvent', 'Language', 'License', 'LinkedBranch', 'LockedEvent', 'Mannequin', 'MarkedAsDuplicateEvent', 'MarketplaceCategory', 'MarketplaceListing', 'MemberFeatureRequestNotification', 'MembersCanDeleteReposClearAuditEntry', 'MembersCanDeleteReposDisableAuditEntry', 'MembersCanDeleteReposEnableAuditEntry', 'MentionedEvent', 'MergeQueue', 'MergeQueueEntry', 'MergedEvent', 'MigrationSource', 'Milestone', 'MilestonedEvent', 'MovedColumnsInProjectEvent', 'OIDCProvider', 'OauthApplicationCreateAuditEntry', 'OrgAddBillingManagerAuditEntry', 'OrgAddMemberAuditEntry', 'OrgBlockUserAuditEntry', 'OrgConfigDisableCollaboratorsOnlyAuditEntry', 'OrgConfigEnableCollaboratorsOnlyAuditEntry', 'OrgCreateAuditEntry', 'OrgDisableOauthAppRestrictionsAuditEntry', 'OrgDisableSamlAuditEntry', 'OrgDisableTwoFactorRequirementAuditEntry', 'OrgEnableOauthAppRestrictionsAuditEntry', 'OrgEnableSamlAuditEntry', 'OrgEnableTwoFactorRequirementAuditEntry', 'OrgInviteMemberAuditEntry', 'OrgInviteToBusinessAuditEntry', 'OrgOauthAppAccessApprovedAuditEntry', 'OrgOauthAppAccessBlockedAuditEntry', 'OrgOauthAppAccessDeniedAuditEntry', 'OrgOauthAppAccessRequestedAuditEntry', 'OrgOauthAppAccessUnblockedAuditEntry', 'OrgRemoveBillingManagerAuditEntry', 'OrgRemoveMemberAuditEntry', 'OrgRemoveOutsideCollaboratorAuditEntry', 'OrgRestoreMemberAuditEntry', 'OrgUnblockUserAuditEntry', 'OrgUpdateDefaultRepositoryPermissionAuditEntry', 'OrgUpdateMemberAuditEntry', 'OrgUpdateMemberRepositoryCreationPermissionAuditEntry', 'OrgUpdateMemberRepositoryInvitationPermissionAuditEntry', 'Organization', 'OrganizationIdentityProvider', 'OrganizationInvitation', 'OrganizationMigration', 'Package', 'PackageFile', 'PackageTag', 'PackageVersion', 'ParentIssueAddedEvent', 'ParentIssueRemovedEvent', 'PendingAssigneeSuggestion', 'PendingCloseSuggestion', 'PendingFieldSuggestion', 'PendingLabelSuggestion', 'PendingTypeSuggestion', 'PinnedDiscussion', 'PinnedEnvironment', 'PinnedEvent', 'PinnedIssue', 'PinnedIssueComment', 'PlanningStatus', 'PrivateRepositoryForkingDisableAuditEntry', 'PrivateRepositoryForkingEnableAuditEntry', 'Project', 'ProjectCard', 'ProjectColumn', 'ProjectV2', 'ProjectV2Field', 'ProjectV2Item', 'ProjectV2ItemFieldDateValue', 'ProjectV2ItemFieldIterationValue', 'ProjectV2ItemFieldMultiSelectValue', 'ProjectV2ItemFieldNumberValue', 'ProjectV2ItemFieldSingleSelectValue', 'ProjectV2ItemFieldTextValue', 'ProjectV2ItemStatusChangedEvent', 'ProjectV2IterationField', 'ProjectV2MultiSelectField', 'ProjectV2SingleSelectField', 'ProjectV2StatusUpdate', 'ProjectV2View', 'ProjectV2Workflow', 'PublicKey', 'PullRequest', 'PullRequestCommit', 'PullRequestCommitCommentThread', 'PullRequestReview', 'PullRequestReviewComment', 'PullRequestReviewThread', 'PullRequestStack', 'PullRequestStackEntry', 'PullRequestThread', 'Push', 'PushAllowance', 'Query', 'Reaction', 'ReadyForReviewEvent', 'Ref', 'ReferencedEvent', 'Release', 'ReleaseAsset', 'RemovedFromMergeQueueEvent', 'RemovedFromProjectEvent', 'RemovedFromProjectV2Event', 'RemovedFromStackEvent', 'RenamedTitleEvent', 'ReopenedEvent', 'RepoAccessAuditEntry', 'RepoAddMemberAuditEntry', 'RepoAddTopicAuditEntry', 'RepoArchivedAuditEntry', 'RepoChangeMergeSettingAuditEntry', 'RepoConfigDisableAnonymousGitAccessAuditEntry', 'RepoConfigDisableCollaboratorsOnlyAuditEntry', 'RepoConfigDisableContributorsOnlyAuditEntry', 'RepoConfigDisableSockpuppetDisallowedAuditEntry', 'RepoConfigEnableAnonymousGitAccessAuditEntry', 'RepoConfigEnableCollaboratorsOnlyAuditEntry', 'RepoConfigEnableContributorsOnlyAuditEntry', 'RepoConfigEnableSockpuppetDisallowedAuditEntry', 'RepoConfigLockAnonymousGitAccessAuditEntry', 'RepoConfigUnlockAnonymousGitAccessAuditEntry', 'RepoCreateAuditEntry', 'RepoDestroyAuditEntry', 'RepoRemoveMemberAuditEntry', 'RepoRemoveTopicAuditEntry', 'Repository', 'RepositoryCustomProperty', 'RepositoryInvitation', 'RepositoryMigration', 'RepositoryRule', 'RepositoryRuleset', 'RepositoryRulesetBypassActor', 'RepositoryTopic', 'RepositoryVisibilityChangeDisableAuditEntry', 'RepositoryVisibilityChangeEnableAuditEntry', 'RepositoryVulnerabilityAlert', 'ReviewDismissalAllowance', 'ReviewDismissedEvent', 'ReviewRequest', 'ReviewRequestRemovedEvent', 'ReviewRequestedEvent', 'SavedReply', 'SecurityAdvisory', 'SponsorsActivity', 'SponsorsListing', 'SponsorsListingFeaturedItem', 'SponsorsTier', 'Sponsorship', 'SponsorshipNewsletter', 'Status', 'StatusCheckRollup', 'StatusContext', 'SubIssueAddedEvent', 'SubIssueRemovedEvent', 'SubscribedEvent', 'Tag', 'Team', 'TeamAddMemberAuditEntry', 'TeamAddRepositoryAuditEntry', 'TeamChangeParentTeamAuditEntry', 'TeamRemoveMemberAuditEntry', 'TeamRemoveRepositoryAuditEntry', 'Topic', 'TransferredEvent', 'Tree', 'UnassignedEvent', 'UnlabeledEvent', 'UnlockedEvent', 'UnmarkedAsDuplicateEvent', 'UnpinnedEvent', 'UnsubscribedEvent', 'User', 'UserBlockedEvent', 'UserContentEdit', 'UserList', 'UserNamespaceRepository', 'UserStatus', 'VerifiableDomain', 'Workflow', 'WorkflowRun', 'WorkflowRunFile']
+- added field `Organization.copilotCodeReviewRunnerConfiguration` -- OrganizationCopilotCodeReviewRunnerConfiguration -- "The effective runner configuration that Copilot code review uses. Requires organization Copilot read permissions."
+- added field `Organization.copilotCodeReviewSettings` -- OrganizationCopilotCodeReviewSettings -- "The organization's Copilot code review settings. Requires organization Copilot read permissions."
+- added field `Organization.organizationCopilotCodeReviewPolicy` -- OrganizationCopilotCodeReviewPolicy -- "The configured and effective Copilot code review policy. Requires organization Copilot read permissions."
+- added argument `Organization.pinnedIssueFields(orderBy)` -- PinnedIssueFieldOrder
+- added field `Organization.planningStatuses` -- PlanningStatusConnection -- "The planning statuses issues in the organization's repositories can be in, or null when issue statuses aren't available. Planning statuses …"
+- added argument `PullRequest.autoMergeRequest(includeStack)` -- Boolean
+- added argument `PullRequest.viewerCanDisableAutoMerge(includeStack)` -- Boolean
+- added argument `PullRequest.viewerCanEnableAutoMerge(includeStack)` -- Boolean
+- added field `PullRequestReview.copilotCodeReviewEffort` -- CopilotCodeReviewEffort -- "The persisted effective effort used to produce this Copilot code review, or null if unavailable."
+- added field `PullRequestReview.isCopilotCodeReview` -- Boolean! -- "Whether this review was produced by Copilot code review. Bot authorship alone does not establish provenance."
+- added field `PullRequestReviewComment.copilotCodeReviewSeverity` -- CopilotCodeReviewSeverity -- "The Copilot code review severity of this comment, or null if unavailable."
+- added field `PullRequestReviewComment.copilotCodeReviewSources` -- [CopilotCodeReviewSource!]! -- "Sources reported as contributing to this comment; may be incomplete."
+- added field `PullRequestReviewComment.isCopilotCodeReview` -- Boolean! -- "Whether this comment was produced by Copilot code review."
+- added field `Repository.pinnedIssueFields` -- IssueFieldsConnection -- "An ordered list of the repository owner's issue fields pinned to issues when no type is selected."
+- added field `Repository.planningStatuses` -- PlanningStatusConnection -- "The planning statuses issues in this repository can be in, or null when issue statuses aren't available for this repository or viewer. Plan…"
+- added field `Repository.repositoryCopilotCodeReviewSettings` -- RepositoryCopilotCodeReviewSettings -- "The repository's Copilot code review settings. Requires repository administration access."
+- added field `User.issueFields` -- IssueFieldsConnection -- "A list of the user's issue fields"
+- added field `User.issueTypes` -- IssueTypeConnection -- "A list of the user's issue types"
+- added field `User.pinnedIssueFields` -- IssueFieldsConnection -- "An ordered list of issue fields pinned to issues when no type is selected."
+- added field `User.planningStatuses` -- PlanningStatusConnection -- "The planning statuses issues in the user's repositories can be in, or null when issue statuses aren't available. Planning statuses are retu…"
+
+### Elsewhere in the schema
+
+- added enum `CopilotCodeReviewEffort` -- The effort level for a Copilot code review. For more information, see [Review effort level](https://docs.github.com/en/copilot/concepts/age…
+- added enum `CopilotCodeReviewEffortLevel` -- A Copilot code review effort level. For more information, see [Review effort level](https://docs.github.com/en/copilot/concepts/agent-capab…
+- added enum `CopilotCodeReviewRequestReason` -- The stable reason a Copilot code review request was denied or conflicted with an existing request.
+- added enum `CopilotCodeReviewRunnerConfiguredBy` -- Which configuration an organization's Copilot code review runner values come from.
+- added enum `CopilotCodeReviewRunnerType` -- The type of runner Copilot code review uses.
+- added enum `CopilotCodeReviewSeverity` -- The severity Copilot code review assigned to a review comment.
+- added enum `CopilotCodeReviewSeverityFilter` -- Which review comment severities Copilot code review leaves out.
+- added object `CopilotCodeReviewSource` -- A validated source reported as contributing to a Copilot code review comment.
+- added enum `CopilotCodeReviewSourceKind` -- The kind of source reported as contributing to a Copilot code review comment.
+- changed input field `CreateIssueFieldInput.ownerId` -- description now: "The ID of the organization or user where the issue field will be created." *(not in GitHub's changelog)*
+- added input field `CreateIssueInput.statusId` -- ID -- "The Node ID of the planning status the issue starts in. It must be an open one listed in the owner's planningStatuses. If you don't have pe…"
+- changed input field `CreateIssueTypeInput.isEnabled` -- description now: "Whether or not the issue type is enabled" *(not in GitHub's changelog)*
+- changed input field `CreateIssueTypeInput.ownerId` -- description now: "The ID of the owner on which the issue type is created" *(not in GitHub's changelog)*
+- added input field `DisablePullRequestAutoMergeInput.includeStack` -- Boolean -- "Disable the stack auto-merge request covering this pull request. This disables auto-merge for all pull requests covered by that request."
+- added input field `EnablePullRequestAutoMergeInput.includeStack` -- Boolean -- "Enable auto-merge for this pull request and any eligible pull requests below it in the stack."
+- added field `Enterprise.copilotCodeReviewPolicy` -- EnterpriseCopilotCodeReviewPolicy -- "The configured Copilot code review policy. Requires enterprise AI controls read permissions."
+- changed field `EnterpriseBillingInfo.bandwidthQuota` -- description now: "The bandwidth quota in GB for all organizations owned by the enterprise. Quotas based on LFS data packs have been removed. Always returns 0." *(not in GitHub's changelog)*
+- changed field `EnterpriseBillingInfo.bandwidthQuota` -- isDeprecated: False -> True *(not in GitHub's changelog)*
+- changed field `EnterpriseBillingInfo.bandwidthQuota` -- deprecationReason: None -> 'Quotas based on LFS data packs have been removed. Always returns 0.' *(not in GitHub's changelog)*
+- changed field `EnterpriseBillingInfo.bandwidthUsage` -- description now: "The bandwidth usage in GB for all organizations owned by the enterprise. LFS bandwidth usage is now reported through the REST API. Always r…" *(not in GitHub's changelog)*
+- changed field `EnterpriseBillingInfo.bandwidthUsage` -- isDeprecated: False -> True *(not in GitHub's changelog)*
+- changed field `EnterpriseBillingInfo.bandwidthUsage` -- deprecationReason: None -> 'LFS bandwidth usage is now reported through the REST API. Always returns 0.' *(not in GitHub's changelog)*
+- changed field `EnterpriseBillingInfo.bandwidthUsagePercentage` -- description now: "The bandwidth usage as a percentage of the bandwidth quota. Quotas based on LFS data packs have been removed. Always returns 0." *(not in GitHub's changelog)*
+- changed field `EnterpriseBillingInfo.bandwidthUsagePercentage` -- isDeprecated: False -> True *(not in GitHub's changelog)*
+- changed field `EnterpriseBillingInfo.bandwidthUsagePercentage` -- deprecationReason: None -> 'Quotas based on LFS data packs have been removed. Always returns 0.' *(not in GitHub's changelog)*
+- added object `EnterpriseCopilotCodeReviewPolicy` -- The enterprise's configured Copilot code review policy, not a user's effective policy.
+- added enum `EnterpriseCopilotCodeReviewPolicyState` -- The configured Copilot code review policy for an enterprise.
+- changed enum value `IssueFieldVisibility.ALL` -- description now: "Visible to everyone who can see the issue." *(not in GitHub's changelog)*
+- changed enum value `IssueFieldVisibility.ORG_ONLY` -- description now: "Visible to members of the owning organization and, where repository context is supplied, collaborators on that repository."
+- changed enum value `IssueFieldVisibility.ORG_ONLY` -- isDeprecated: False -> True
+- changed enum value `IssueFieldVisibility.ORG_ONLY` -- deprecationReason: None -> '`ORG_ONLY` will be removed. Use `RESTRICTED` instead. Removal on 2027-04-01 UTC.'
+- added enum value `IssueFieldVisibility.RESTRICTED` -- -- "Visible to the owner and to collaborators on the repository the field is read through."
+- added field `Mutation.requestCopilotCodeReview` -- RequestCopilotCodeReviewPayload -- "Requests a Copilot code review. Every call attempts to advance the Copilot code review lifecycle for the pull request: if no Copilot review…"
+- added field `Mutation.setIssueStatus` -- SetIssueStatusPayload -- "Sets the status of an issue, closing or reopening it when the status calls for it. Issue statuses are in public preview and subject to chan…"
+- added field `Mutation.updateEnterpriseCopilotCodeReviewPolicy` -- UpdateEnterpriseCopilotCodeReviewPolicyPayload -- "Updates an enterprise's Copilot code review policy using the existing policy propagation and notification behavior."
+- added field `Mutation.updateOrganizationCopilotCodeReviewPolicy` -- UpdateOrganizationCopilotCodeReviewPolicyPayload -- "Updates an organization's Copilot code review policy when the enterprise delegates control to organization administrators."
+- added field `Mutation.updateOrganizationCopilotCodeReviewRunnerConfiguration` -- UpdateOrganizationCopilotCodeReviewRunnerConfigurationPayload -- "Sets the runner configuration that Copilot code review uses for an organization. A LABELED runner requires at least one label or a runner g…"
+- added field `Mutation.updateOrganizationCopilotCodeReviewSettings` -- UpdateOrganizationCopilotCodeReviewSettingsPayload -- "Updates an organization's Copilot code review settings. Omitted settings are not changed."
+- added field `Mutation.updateRepositoryCopilotCodeReviewSettings` -- UpdateRepositoryCopilotCodeReviewSettingsPayload -- "Updates a repository's Copilot code review settings. Omitted settings are not changed."
+- added object `OrganizationCopilotCodeReviewDefaultEffort` -- An organization's default Copilot code review effort.
+- added enum `OrganizationCopilotCodeReviewEffortSetting` -- The default Copilot code review effort to set for an organization. For more information, see [Review effort level](https://docs.github.com/…
+- added object `OrganizationCopilotCodeReviewPolicy` -- The organization's configured and effective Copilot code review policy.
+- added enum `OrganizationCopilotCodeReviewPolicyConflict` -- Why an organization's Copilot code review policy was not updated.
+- added enum `OrganizationCopilotCodeReviewPolicyManager` -- The scope that controls an organization's Copilot code review policy.
+- added enum `OrganizationCopilotCodeReviewPolicyState` -- The Copilot code review policy state for an organization.
+- added object `OrganizationCopilotCodeReviewRunnerConfiguration` -- The effective runner configuration that Copilot code review uses for an organization.
+- added object `OrganizationCopilotCodeReviewSettings` -- An organization's Copilot code review settings.
+- added enum `OrganizationCopilotCodeReviewSettingsConflict` -- Why an organization's Copilot code review settings were not updated.
+- changed type `OrganizationOrUser` -- description now: "An organization or user that can own resources." *(not in GitHub's changelog)*
+- added input_object `PinnedIssueFieldOrder` -- Ordering options for pinned issue field connections.
+- added enum `PinnedIssueFieldOrderField` -- Properties by which pinned issue fields can be ordered.
+- added object `PlanningStatus` -- A planning status an issue can be in. Issue statuses are in public preview and subject to change. They're rolling out gradually, so they mi…
+- added object `PlanningStatusCategory` -- The category of a planning status, which decides whether the issue is open or closed. Issue statuses are in public preview and subject to c…
+- added object `PlanningStatusConnection` -- The connection type for PlanningStatus.
+- added object `PlanningStatusEdge` -- An edge in a connection.
+- changed field `ProjectV2Field.isIssueField` -- description now: "Returns true if this field is associated with an issue field" *(not in GitHub's changelog)*
+- changed field `ProjectV2Field.issueField` -- description now: "The issue field associated with this project field, if any" *(not in GitHub's changelog)*
+- changed field `ProjectV2FieldCommon.isIssueField` -- description now: "Returns true if this field is associated with an issue field" *(not in GitHub's changelog)*
+- changed field `ProjectV2IterationField.isIssueField` -- description now: "Returns true if this field is associated with an issue field" *(not in GitHub's changelog)*
+- changed field `ProjectV2MultiSelectField.isIssueField` -- description now: "Returns true if this field is associated with an issue field" *(not in GitHub's changelog)*
+- changed field `ProjectV2MultiSelectField.issueField` -- description now: "The issue field associated with this project field, if any" *(not in GitHub's changelog)*
+- changed field `ProjectV2SingleSelectField.isIssueField` -- description now: "Returns true if this field is associated with an issue field" *(not in GitHub's changelog)*
+- changed field `ProjectV2SingleSelectField.issueField` -- description now: "The issue field associated with this project field, if any" *(not in GitHub's changelog)*
+- added field `PullRequestReviewThread.resolutionReason` -- PullRequestReviewThreadResolutionReason -- "The reason this thread was resolved, if one was recorded. Currently only Copilot code review threads record a reason."
+- changed field `Repository.issueFields` -- description now: "A list of the repository's issue fields, inherited from the repository's owner" *(not in GitHub's changelog)*
+- added object `RepositoryCopilotCodeReviewEffort` -- A repository's Copilot code review effort.
+- added enum `RepositoryCopilotCodeReviewEffortSetting` -- The Copilot code review effort to set for a repository. For more information, see [Review effort level](https://docs.github.com/en/copilot/…
+- added object `RepositoryCopilotCodeReviewSettings` -- A repository's Copilot code review settings. These settings tune reviews; they do not enable Copilot code review.
+- added enum value `RepositoryPermission.MODERATE` -- -- "Can read and clone this repository. Can also moderate and edit issues and manage pull requests without write access"
+- changed enum value `RepositoryPermission.TRIAGE_PLUS` -- description now: "Can read and clone this repository. Can also moderate and edit issues and manage pull requests without write access"
+- changed enum value `RepositoryPermission.TRIAGE_PLUS` -- isDeprecated: False -> True
+- changed enum value `RepositoryPermission.TRIAGE_PLUS` -- deprecationReason: None -> 'TRIAGE_PLUS has been renamed to MODERATE. Use MODERATE instead. Removal on 2027-04-01 UTC.'
+- added enum value `RepositoryRuleType.UNKNOWN` -- -- "The rule type is unavailable in the current schema. This value cannot be used to create or update a rule."
+- added input_object `RequestCopilotCodeReviewInput` -- Autogenerated input type of RequestCopilotCodeReview
+- added object `RequestCopilotCodeReviewPayload` -- Autogenerated return type of RequestCopilotCodeReview.
+- added input_object `SetIssueStatusInput` -- Autogenerated input type of SetIssueStatus
+- added object `SetIssueStatusPayload` -- Autogenerated return type of SetIssueStatus.
+- added input_object `UpdateEnterpriseCopilotCodeReviewPolicyInput` -- Autogenerated input type of UpdateEnterpriseCopilotCodeReviewPolicy
+- added object `UpdateEnterpriseCopilotCodeReviewPolicyPayload` -- Autogenerated return type of UpdateEnterpriseCopilotCodeReviewPolicy.
+- added input field `UpdateIssueInput.statusId` -- ID -- "The Node ID of the planning status to move the issue into. It must be one listed in the owner's planningStatuses. The planning status decid…"
+- changed input field `UpdateIssueTypeInput.isEnabled` -- description now: "Whether or not the issue type is enabled" *(not in GitHub's changelog)*
+- added input_object `UpdateOrganizationCopilotCodeReviewPolicyInput` -- Autogenerated input type of UpdateOrganizationCopilotCodeReviewPolicy
+- added object `UpdateOrganizationCopilotCodeReviewPolicyPayload` -- Autogenerated return type of UpdateOrganizationCopilotCodeReviewPolicy.
+- added input_object `UpdateOrganizationCopilotCodeReviewRunnerConfigurationInput` -- Autogenerated input type of UpdateOrganizationCopilotCodeReviewRunnerConfiguration
+- added object `UpdateOrganizationCopilotCodeReviewRunnerConfigurationPayload` -- Autogenerated return type of UpdateOrganizationCopilotCodeReviewRunnerConfiguration.
+- added input_object `UpdateOrganizationCopilotCodeReviewSettingsInput` -- Autogenerated input type of UpdateOrganizationCopilotCodeReviewSettings
+- added object `UpdateOrganizationCopilotCodeReviewSettingsPayload` -- Autogenerated return type of UpdateOrganizationCopilotCodeReviewSettings.
+- added input_object `UpdateRepositoryCopilotCodeReviewSettingsInput` -- Autogenerated input type of UpdateRepositoryCopilotCodeReviewSettings
+- added object `UpdateRepositoryCopilotCodeReviewSettingsPayload` -- Autogenerated return type of UpdateRepositoryCopilotCodeReviewSettings.
+- changed type `_Entity` -- possibleTypes: ['AddedToMergeQueueEvent', 'AddedToProjectEvent', 'AddedToProjectV2Event', 'AddedToStackEvent', 'App', 'AssignedEvent', 'AutoMergeDisabledEvent', 'AutoMergeEnabledEvent', 'AutoRebaseEnabledEvent', 'AutoSquashEnabledEvent', 'AutomaticBaseChangeFailedEvent', 'AutomaticBaseChangeSucceededEvent', 'BaseRefChangedEvent', 'BaseRefDeletedEvent', 'BaseRefForcePushedEvent', 'Blob', 'BlockedByAddedEvent', 'BlockedByRemovedEvent', 'BlockingAddedEvent', 'BlockingRemovedEvent', 'Bot', 'BranchProtectionRule', 'BypassForcePushAllowance', 'BypassPullRequestAllowance', 'CWE', 'CheckRun', 'CheckSuite', 'ClosedEvent', 'CodeOfConduct', 'CommentDeletedEvent', 'Commit', 'CommitComment', 'CommitCommentThread', 'Comparison', 'ConnectedEvent', 'ConvertToDraftEvent', 'ConvertedFromDraftEvent', 'ConvertedNoteToIssueEvent', 'ConvertedToDiscussionEvent', 'CrossReferencedEvent', 'DemilestonedEvent', 'DependencyGraphManifest', 'DeployKey', 'DeployedEvent', 'Deployment', 'DeploymentEnvironmentChangedEvent', 'DeploymentReview', 'DeploymentStatus', 'DisconnectedEvent', 'Discussion', 'DiscussionCategory', 'DiscussionComment', 'DiscussionPoll', 'DiscussionPollOption', 'DraftIssue', 'Enterprise', 'EnterpriseAdministratorInvitation', 'EnterpriseIdentityProvider', 'EnterpriseMemberInvitation', 'EnterpriseRepositoryInfo', 'EnterpriseServerInstallation', 'EnterpriseServerUserAccount', 'EnterpriseServerUserAccountEmail', 'EnterpriseServerUserAccountsUpload', 'EnterpriseTeam', 'EnterpriseUserAccount', 'Environment', 'ExternalIdentity', 'Gist', 'GistComment', 'HeadRefDeletedEvent', 'HeadRefForcePushedEvent', 'HeadRefRestoredEvent', 'IpAllowListEntry', 'Issue', 'IssueComment', 'IssueCommentPinnedEvent', 'IssueCommentUnpinnedEvent', 'IssueFieldAddedEvent', 'IssueFieldChangedEvent', 'IssueFieldDate', 'IssueFieldDateValue', 'IssueFieldMultiSelect', 'IssueFieldMultiSelectValue', 'IssueFieldNumber', 'IssueFieldNumberValue', 'IssueFieldRemovedEvent', 'IssueFieldSingleSelect', 'IssueFieldSingleSelectOption', 'IssueFieldSingleSelectValue', 'IssueFieldText', 'IssueFieldTextValue', 'IssueType', 'IssueTypeAddedEvent', 'IssueTypeChangedEvent', 'IssueTypeRemovedEvent', 'Label', 'LabeledEvent', 'Language', 'License', 'LinkedBranch', 'LockedEvent', 'Mannequin', 'MarkedAsDuplicateEvent', 'MarketplaceCategory', 'MarketplaceListing', 'MemberFeatureRequestNotification', 'MembersCanDeleteReposClearAuditEntry', 'MembersCanDeleteReposDisableAuditEntry', 'MembersCanDeleteReposEnableAuditEntry', 'MentionedEvent', 'MergeQueue', 'MergeQueueEntry', 'MergedEvent', 'MigrationSource', 'Milestone', 'MilestonedEvent', 'MovedColumnsInProjectEvent', 'OIDCProvider', 'OauthApplicationCreateAuditEntry', 'OrgAddBillingManagerAuditEntry', 'OrgAddMemberAuditEntry', 'OrgBlockUserAuditEntry', 'OrgConfigDisableCollaboratorsOnlyAuditEntry', 'OrgConfigEnableCollaboratorsOnlyAuditEntry', 'OrgCreateAuditEntry', 'OrgDisableOauthAppRestrictionsAuditEntry', 'OrgDisableSamlAuditEntry', 'OrgDisableTwoFactorRequirementAuditEntry', 'OrgEnableOauthAppRestrictionsAuditEntry', 'OrgEnableSamlAuditEntry', 'OrgEnableTwoFactorRequirementAuditEntry', 'OrgInviteMemberAuditEntry', 'OrgInviteToBusinessAuditEntry', 'OrgOauthAppAccessApprovedAuditEntry', 'OrgOauthAppAccessBlockedAuditEntry', 'OrgOauthAppAccessDeniedAuditEntry', 'OrgOauthAppAccessRequestedAuditEntry', 'OrgOauthAppAccessUnblockedAuditEntry', 'OrgRemoveBillingManagerAuditEntry', 'OrgRemoveMemberAuditEntry', 'OrgRemoveOutsideCollaboratorAuditEntry', 'OrgRestoreMemberAuditEntry', 'OrgUnblockUserAuditEntry', 'OrgUpdateDefaultRepositoryPermissionAuditEntry', 'OrgUpdateMemberAuditEntry', 'OrgUpdateMemberRepositoryCreationPermissionAuditEntry', 'OrgUpdateMemberRepositoryInvitationPermissionAuditEntry', 'Organization', 'OrganizationIdentityProvider', 'OrganizationInvitation', 'Package', 'PackageFile', 'PackageTag', 'PackageVersion', 'ParentIssueAddedEvent', 'ParentIssueRemovedEvent', 'PendingAssigneeSuggestion', 'PendingCloseSuggestion', 'PendingFieldSuggestion', 'PendingLabelSuggestion', 'PendingTypeSuggestion', 'PinnedDiscussion', 'PinnedEnvironment', 'PinnedEvent', 'PinnedIssue', 'PinnedIssueComment', 'PrivateRepositoryForkingDisableAuditEntry', 'PrivateRepositoryForkingEnableAuditEntry', 'Project', 'ProjectCard', 'ProjectColumn', 'ProjectV2', 'ProjectV2Field', 'ProjectV2Item', 'ProjectV2ItemFieldDateValue', 'ProjectV2ItemFieldIterationValue', 'ProjectV2ItemFieldMultiSelectValue', 'ProjectV2ItemFieldNumberValue', 'ProjectV2ItemFieldSingleSelectValue', 'ProjectV2ItemFieldTextValue', 'ProjectV2ItemStatusChangedEvent', 'ProjectV2IterationField', 'ProjectV2MultiSelectField', 'ProjectV2SingleSelectField', 'ProjectV2StatusUpdate', 'ProjectV2View', 'ProjectV2Workflow', 'PublicKey', 'PullRequest', 'PullRequestCommit', 'PullRequestCommitCommentThread', 'PullRequestReview', 'PullRequestReviewComment', 'PullRequestReviewThread', 'PullRequestStack', 'PullRequestStackEntry', 'PullRequestThread', 'Push', 'PushAllowance', 'Query', 'Reaction', 'ReadyForReviewEvent', 'Ref', 'ReferencedEvent', 'Release', 'ReleaseAsset', 'RemovedFromMergeQueueEvent', 'RemovedFromProjectEvent', 'RemovedFromProjectV2Event', 'RemovedFromStackEvent', 'RenamedTitleEvent', 'ReopenedEvent', 'RepoAccessAuditEntry', 'RepoAddMemberAuditEntry', 'RepoAddTopicAuditEntry', 'RepoArchivedAuditEntry', 'RepoChangeMergeSettingAuditEntry', 'RepoConfigDisableAnonymousGitAccessAuditEntry', 'RepoConfigDisableCollaboratorsOnlyAuditEntry', 'RepoConfigDisableContributorsOnlyAuditEntry', 'RepoConfigDisableSockpuppetDisallowedAuditEntry', 'RepoConfigEnableAnonymousGitAccessAuditEntry', 'RepoConfigEnableCollaboratorsOnlyAuditEntry', 'RepoConfigEnableContributorsOnlyAuditEntry', 'RepoConfigEnableSockpuppetDisallowedAuditEntry', 'RepoConfigLockAnonymousGitAccessAuditEntry', 'RepoConfigUnlockAnonymousGitAccessAuditEntry', 'RepoCreateAuditEntry', 'RepoDestroyAuditEntry', 'RepoRemoveMemberAuditEntry', 'RepoRemoveTopicAuditEntry', 'Repository', 'RepositoryCustomProperty', 'RepositoryInvitation', 'RepositoryMigration', 'RepositoryRule', 'RepositoryRuleset', 'RepositoryRulesetBypassActor', 'RepositoryTopic', 'RepositoryVisibilityChangeDisableAuditEntry', 'RepositoryVisibilityChangeEnableAuditEntry', 'RepositoryVulnerabilityAlert', 'ReviewDismissalAllowance', 'ReviewDismissedEvent', 'ReviewRequest', 'ReviewRequestRemovedEvent', 'ReviewRequestedEvent', 'SavedReply', 'SecurityAdvisory', 'SponsorsActivity', 'SponsorsListing', 'SponsorsListingFeaturedItem', 'SponsorsTier', 'Sponsorship', 'SponsorshipNewsletter', 'Status', 'StatusCheckRollup', 'StatusContext', 'SubIssueAddedEvent', 'SubIssueRemovedEvent', 'SubscribedEvent', 'Team', 'TeamAddMemberAuditEntry', 'TeamAddRepositoryAuditEntry', 'TeamChangeParentTeamAuditEntry', 'TeamRemoveMemberAuditEntry', 'TeamRemoveRepositoryAuditEntry', 'Topic', 'TransferredEvent', 'Tree', 'UnassignedEvent', 'UnlabeledEvent', 'UnlockedEvent', 'UnmarkedAsDuplicateEvent', 'UnpinnedEvent', 'UnsubscribedEvent', 'User', 'UserBlockedEvent', 'UserContentEdit', 'UserList', 'UserNamespaceRepository', 'UserStatus', 'VerifiableDomain', 'Workflow', 'WorkflowRun', 'WorkflowRunFile'] -> ['AddedToMergeQueueEvent', 'AddedToProjectEvent', 'AddedToProjectV2Event', 'AddedToStackEvent', 'App', 'AssignedEvent', 'AutoMergeDisabledEvent', 'AutoMergeEnabledEvent', 'AutoRebaseEnabledEvent', 'AutoSquashEnabledEvent', 'AutomaticBaseChangeFailedEvent', 'AutomaticBaseChangeSucceededEvent', 'BaseRefChangedEvent', 'BaseRefDeletedEvent', 'BaseRefForcePushedEvent', 'Blob', 'BlockedByAddedEvent', 'BlockedByRemovedEvent', 'BlockingAddedEvent', 'BlockingRemovedEvent', 'Bot', 'BranchProtectionRule', 'BypassForcePushAllowance', 'BypassPullRequestAllowance', 'CWE', 'CheckRun', 'CheckSuite', 'ClosedEvent', 'CodeOfConduct', 'CommentDeletedEvent', 'Commit', 'CommitComment', 'CommitCommentThread', 'Comparison', 'ConnectedEvent', 'ConvertToDraftEvent', 'ConvertedFromDraftEvent', 'ConvertedNoteToIssueEvent', 'ConvertedToDiscussionEvent', 'CrossReferencedEvent', 'DemilestonedEvent', 'DependencyGraphManifest', 'DeployKey', 'DeployedEvent', 'Deployment', 'DeploymentEnvironmentChangedEvent', 'DeploymentReview', 'DeploymentStatus', 'DisconnectedEvent', 'Discussion', 'DiscussionCategory', 'DiscussionComment', 'DiscussionPoll', 'DiscussionPollOption', 'DraftIssue', 'Enterprise', 'EnterpriseAdministratorInvitation', 'EnterpriseIdentityProvider', 'EnterpriseMemberInvitation', 'EnterpriseRepositoryInfo', 'EnterpriseServerInstallation', 'EnterpriseServerUserAccount', 'EnterpriseServerUserAccountEmail', 'EnterpriseServerUserAccountsUpload', 'EnterpriseTeam', 'EnterpriseUserAccount', 'Environment', 'ExternalIdentity', 'Gist', 'GistComment', 'HeadRefDeletedEvent', 'HeadRefForcePushedEvent', 'HeadRefRestoredEvent', 'IpAllowListEntry', 'Issue', 'IssueComment', 'IssueCommentPinnedEvent', 'IssueCommentUnpinnedEvent', 'IssueFieldAddedEvent', 'IssueFieldChangedEvent', 'IssueFieldDate', 'IssueFieldDateValue', 'IssueFieldMultiSelect', 'IssueFieldMultiSelectValue', 'IssueFieldNumber', 'IssueFieldNumberValue', 'IssueFieldRemovedEvent', 'IssueFieldSingleSelect', 'IssueFieldSingleSelectOption', 'IssueFieldSingleSelectValue', 'IssueFieldText', 'IssueFieldTextValue', 'IssueType', 'IssueTypeAddedEvent', 'IssueTypeChangedEvent', 'IssueTypeRemovedEvent', 'Label', 'LabeledEvent', 'Language', 'License', 'LinkedBranch', 'LockedEvent', 'Mannequin', 'MarkedAsDuplicateEvent', 'MarketplaceCategory', 'MarketplaceListing', 'MemberFeatureRequestNotification', 'MembersCanDeleteReposClearAuditEntry', 'MembersCanDeleteReposDisableAuditEntry', 'MembersCanDeleteReposEnableAuditEntry', 'MentionedEvent', 'MergeQueue', 'MergeQueueEntry', 'MergedEvent', 'MigrationSource', 'Milestone', 'MilestonedEvent', 'MovedColumnsInProjectEvent', 'OIDCProvider', 'OauthApplicationCreateAuditEntry', 'OrgAddBillingManagerAuditEntry', 'OrgAddMemberAuditEntry', 'OrgBlockUserAuditEntry', 'OrgConfigDisableCollaboratorsOnlyAuditEntry', 'OrgConfigEnableCollaboratorsOnlyAuditEntry', 'OrgCreateAuditEntry', 'OrgDisableOauthAppRestrictionsAuditEntry', 'OrgDisableSamlAuditEntry', 'OrgDisableTwoFactorRequirementAuditEntry', 'OrgEnableOauthAppRestrictionsAuditEntry', 'OrgEnableSamlAuditEntry', 'OrgEnableTwoFactorRequirementAuditEntry', 'OrgInviteMemberAuditEntry', 'OrgInviteToBusinessAuditEntry', 'OrgOauthAppAccessApprovedAuditEntry', 'OrgOauthAppAccessBlockedAuditEntry', 'OrgOauthAppAccessDeniedAuditEntry', 'OrgOauthAppAccessRequestedAuditEntry', 'OrgOauthAppAccessUnblockedAuditEntry', 'OrgRemoveBillingManagerAuditEntry', 'OrgRemoveMemberAuditEntry', 'OrgRemoveOutsideCollaboratorAuditEntry', 'OrgRestoreMemberAuditEntry', 'OrgUnblockUserAuditEntry', 'OrgUpdateDefaultRepositoryPermissionAuditEntry', 'OrgUpdateMemberAuditEntry', 'OrgUpdateMemberRepositoryCreationPermissionAuditEntry', 'OrgUpdateMemberRepositoryInvitationPermissionAuditEntry', 'Organization', 'OrganizationIdentityProvider', 'OrganizationInvitation', 'Package', 'PackageFile', 'PackageTag', 'PackageVersion', 'ParentIssueAddedEvent', 'ParentIssueRemovedEvent', 'PendingAssigneeSuggestion', 'PendingCloseSuggestion', 'PendingFieldSuggestion', 'PendingLabelSuggestion', 'PendingTypeSuggestion', 'PinnedDiscussion', 'PinnedEnvironment', 'PinnedEvent', 'PinnedIssue', 'PinnedIssueComment', 'PlanningStatus', 'PrivateRepositoryForkingDisableAuditEntry', 'PrivateRepositoryForkingEnableAuditEntry', 'Project', 'ProjectCard', 'ProjectColumn', 'ProjectV2', 'ProjectV2Field', 'ProjectV2Item', 'ProjectV2ItemFieldDateValue', 'ProjectV2ItemFieldIterationValue', 'ProjectV2ItemFieldMultiSelectValue', 'ProjectV2ItemFieldNumberValue', 'ProjectV2ItemFieldSingleSelectValue', 'ProjectV2ItemFieldTextValue', 'ProjectV2ItemStatusChangedEvent', 'ProjectV2IterationField', 'ProjectV2MultiSelectField', 'ProjectV2SingleSelectField', 'ProjectV2StatusUpdate', 'ProjectV2View', 'ProjectV2Workflow', 'PublicKey', 'PullRequest', 'PullRequestCommit', 'PullRequestCommitCommentThread', 'PullRequestReview', 'PullRequestReviewComment', 'PullRequestReviewThread', 'PullRequestStack', 'PullRequestStackEntry', 'PullRequestThread', 'Push', 'PushAllowance', 'Query', 'Reaction', 'ReadyForReviewEvent', 'Ref', 'ReferencedEvent', 'Release', 'ReleaseAsset', 'RemovedFromMergeQueueEvent', 'RemovedFromProjectEvent', 'RemovedFromProjectV2Event', 'RemovedFromStackEvent', 'RenamedTitleEvent', 'ReopenedEvent', 'RepoAccessAuditEntry', 'RepoAddMemberAuditEntry', 'RepoAddTopicAuditEntry', 'RepoArchivedAuditEntry', 'RepoChangeMergeSettingAuditEntry', 'RepoConfigDisableAnonymousGitAccessAuditEntry', 'RepoConfigDisableCollaboratorsOnlyAuditEntry', 'RepoConfigDisableContributorsOnlyAuditEntry', 'RepoConfigDisableSockpuppetDisallowedAuditEntry', 'RepoConfigEnableAnonymousGitAccessAuditEntry', 'RepoConfigEnableCollaboratorsOnlyAuditEntry', 'RepoConfigEnableContributorsOnlyAuditEntry', 'RepoConfigEnableSockpuppetDisallowedAuditEntry', 'RepoConfigLockAnonymousGitAccessAuditEntry', 'RepoConfigUnlockAnonymousGitAccessAuditEntry', 'RepoCreateAuditEntry', 'RepoDestroyAuditEntry', 'RepoRemoveMemberAuditEntry', 'RepoRemoveTopicAuditEntry', 'Repository', 'RepositoryCustomProperty', 'RepositoryInvitation', 'RepositoryMigration', 'RepositoryRule', 'RepositoryRuleset', 'RepositoryRulesetBypassActor', 'RepositoryTopic', 'RepositoryVisibilityChangeDisableAuditEntry', 'RepositoryVisibilityChangeEnableAuditEntry', 'RepositoryVulnerabilityAlert', 'ReviewDismissalAllowance', 'ReviewDismissedEvent', 'ReviewRequest', 'ReviewRequestRemovedEvent', 'ReviewRequestedEvent', 'SavedReply', 'SecurityAdvisory', 'SponsorsActivity', 'SponsorsListing', 'SponsorsListingFeaturedItem', 'SponsorsTier', 'Sponsorship', 'SponsorshipNewsletter', 'Status', 'StatusCheckRollup', 'StatusContext', 'SubIssueAddedEvent', 'SubIssueRemovedEvent', 'SubscribedEvent', 'Team', 'TeamAddMemberAuditEntry', 'TeamAddRepositoryAuditEntry', 'TeamChangeParentTeamAuditEntry', 'TeamRemoveMemberAuditEntry', 'TeamRemoveRepositoryAuditEntry', 'Topic', 'TransferredEvent', 'Tree', 'UnassignedEvent', 'UnlabeledEvent', 'UnlockedEvent', 'UnmarkedAsDuplicateEvent', 'UnpinnedEvent', 'UnsubscribedEvent', 'User', 'UserBlockedEvent', 'UserContentEdit', 'UserList', 'UserNamespaceRepository', 'UserStatus', 'VerifiableDomain', 'Workflow', 'WorkflowRun', 'WorkflowRunFile'] *(not in GitHub's changelog)*
+
+### GitHub's changelog since 2026-10-27
+
+- 2026-10-27: Field `requireExtraApprovalForUnattributedChanges` was added to object type `PullRequestParameters`
+- 2026-10-27: Input field `requireExtraApprovalForUnattributedChanges` of type `Boolean` was added to input object type `PullRequestParametersInput`
+- 2026-11-02: Enum value `MODERATE` was added to enum `RepositoryPermission`
+- 2026-11-02: On member `RepositoryPermission.TRIAGE_PLUS`:`TRIAGE_PLUS` will be removed. Use MODERATE instead. Effective 2027-04-01.
+- 2026-11-03: Type `CopilotCodeReviewEffort` was added
+- 2026-11-03: Enum value `AUTO` was added to enum `CopilotCodeReviewEffort`
+- 2026-11-03: Enum value `BALANCED` was added to enum `CopilotCodeReviewEffort`
+- 2026-11-03: Enum value `LITE` was added to enum `CopilotCodeReviewEffort`
+- 2026-11-03: Enum value `MAX` was added to enum `CopilotCodeReviewEffort`
+- 2026-11-03: Type `CopilotCodeReviewRequestReason` was added
+- 2026-11-03: Enum value `ACTOR_INELIGIBLE` was added to enum `CopilotCodeReviewRequestReason`
+- 2026-11-03: Enum value `APP_NOT_INSTALLED` was added to enum `CopilotCodeReviewRequestReason`
+- 2026-11-03: Enum value `LICENSED_ORGANIZATION_UNAVAILABLE` was added to enum `CopilotCodeReviewRequestReason`
+- 2026-11-03: Enum value `NO_QUOTA_REMAINING` was added to enum `CopilotCodeReviewRequestReason`
+- 2026-11-03: Enum value `REPOSITORY_INELIGIBLE` was added to enum `CopilotCodeReviewRequestReason`
+- 2026-11-03: Enum value `REQUEST_CONFLICT` was added to enum `CopilotCodeReviewRequestReason`
+- 2026-11-03: Type `RequestCopilotCodeReviewInput` was added
+- 2026-11-03: Input field `clientMutationId` of type `String` was added to input object type `RequestCopilotCodeReviewInput`
+- 2026-11-03: Input field `pullRequestId` of type `ID!` was added to input object type `RequestCopilotCodeReviewInput`
+- 2026-11-03: Input field `reviewEffort` of type `CopilotCodeReviewEffort` was added to input object type `RequestCopilotCodeReviewInput`
+- 2026-11-03: Type `RequestCopilotCodeReviewPayload` was added
+- 2026-11-03: Field `actor` was added to object type `RequestCopilotCodeReviewPayload`
+- 2026-11-03: Field `clientMutationId` was added to object type `RequestCopilotCodeReviewPayload`
+- 2026-11-03: Field `failureReason` was added to object type `RequestCopilotCodeReviewPayload`
+- 2026-11-03: Field `pullRequest` was added to object type `RequestCopilotCodeReviewPayload`
+- 2026-11-03: Field `reviewRequest` was added to object type `RequestCopilotCodeReviewPayload`
+- 2026-11-03: Field `success` was added to object type `RequestCopilotCodeReviewPayload`
+- 2026-11-03: Field `requestCopilotCodeReview` was added to object type `Mutation`
+- 2026-11-03: Argument `input: RequestCopilotCodeReviewInput!` added to field `Mutation.requestCopilotCodeReview`
+- 2026-11-04: Type `CopilotCodeReviewSource` was added
+- 2026-11-04: Field `kind` was added to object type `CopilotCodeReviewSource`
+- 2026-11-04: Field `name` was added to object type `CopilotCodeReviewSource`
+- 2026-11-04: Field `path` was added to object type `CopilotCodeReviewSource`
+- 2026-11-04: Type `CopilotCodeReviewSourceKind` was added
+- 2026-11-04: Enum value `CUSTOM_INSTRUCTIONS` was added to enum `CopilotCodeReviewSourceKind`
+- 2026-11-04: Enum value `MCP` was added to enum `CopilotCodeReviewSourceKind`
+- 2026-11-04: Enum value `SKILL` was added to enum `CopilotCodeReviewSourceKind`
+- 2026-11-04: Field `copilotCodeReviewEffort` was added to object type `PullRequestReview`
+- 2026-11-04: Field `isCopilotCodeReview` was added to object type `PullRequestReview`
+- 2026-11-04: Field `copilotCodeReviewSources` was added to object type `PullRequestReviewComment`
+- 2026-11-04: Field `isCopilotCodeReview` was added to object type `PullRequestReviewComment`
+- 2026-11-05: Type `CopilotCodeReviewEffortLevel` was added
+- 2026-11-05: Enum value `AUTO` was added to enum `CopilotCodeReviewEffortLevel`
+- 2026-11-05: Enum value `BALANCED` was added to enum `CopilotCodeReviewEffortLevel`
+- 2026-11-05: Enum value `LITE` was added to enum `CopilotCodeReviewEffortLevel`
+- 2026-11-05: Enum value `MAX` was added to enum `CopilotCodeReviewEffortLevel`
+- 2026-11-05: Type `CopilotCodeReviewRunnerConfiguredBy` was added
+- 2026-11-05: Enum value `CODE_REVIEW` was added to enum `CopilotCodeReviewRunnerConfiguredBy`
+- 2026-11-05: Enum value `CODING_AGENT` was added to enum `CopilotCodeReviewRunnerConfiguredBy`
+- 2026-11-05: Type `CopilotCodeReviewRunnerType` was added
+- 2026-11-05: Enum value `LABELED` was added to enum `CopilotCodeReviewRunnerType`
+- 2026-11-05: Enum value `STANDARD` was added to enum `CopilotCodeReviewRunnerType`
+- 2026-11-05: Type `CopilotCodeReviewSeverityFilter` was added
+- 2026-11-05: Enum value `LOW` was added to enum `CopilotCodeReviewSeverityFilter`
+- 2026-11-05: Enum value `LOW_AND_MEDIUM` was added to enum `CopilotCodeReviewSeverityFilter`
+- 2026-11-05: Enum value `NO_FILTER` was added to enum `CopilotCodeReviewSeverityFilter`
+- 2026-11-05: Type `EnterpriseCopilotCodeReviewPolicy` was added
+- 2026-11-05: Field `policyState` was added to object type `EnterpriseCopilotCodeReviewPolicy`
+- 2026-11-05: Type `EnterpriseCopilotCodeReviewPolicyState` was added
+- 2026-11-05: Enum value `CONFIGURED_BY_ORGANIZATION_ADMINS` was added to enum `EnterpriseCopilotCodeReviewPolicyState`
+- 2026-11-05: Enum value `DISABLED_FOR_ALL_ORGANIZATIONS` was added to enum `EnterpriseCopilotCodeReviewPolicyState`
+- 2026-11-05: Enum value `ENABLED_FOR_ALL_ORGANIZATIONS` was added to enum `EnterpriseCopilotCodeReviewPolicyState`
+- 2026-11-05: Type `OrganizationCopilotCodeReviewDefaultEffort` was added
+- 2026-11-05: Field `configured` was added to object type `OrganizationCopilotCodeReviewDefaultEffort`
+- 2026-11-05: Field `editable` was added to object type `OrganizationCopilotCodeReviewDefaultEffort`
+- 2026-11-05: Field `effective` was added to object type `OrganizationCopilotCodeReviewDefaultEffort`
+- 2026-11-05: Field `githubDefault` was added to object type `OrganizationCopilotCodeReviewDefaultEffort`
+- 2026-11-05: Field `managedBy` was added to object type `OrganizationCopilotCodeReviewDefaultEffort`
+- 2026-11-05: Type `OrganizationCopilotCodeReviewEffortSetting` was added
+- 2026-11-05: Enum value `AUTO` was added to enum `OrganizationCopilotCodeReviewEffortSetting`
+- 2026-11-05: Enum value `BALANCED` was added to enum `OrganizationCopilotCodeReviewEffortSetting`
+- 2026-11-05: Enum value `INHERIT` was added to enum `OrganizationCopilotCodeReviewEffortSetting`
+- 2026-11-05: Enum value `LITE` was added to enum `OrganizationCopilotCodeReviewEffortSetting`
+- 2026-11-05: Enum value `MAX` was added to enum `OrganizationCopilotCodeReviewEffortSetting`
+- 2026-11-05: Type `OrganizationCopilotCodeReviewPolicy` was added
+- 2026-11-05: Field `configuredState` was added to object type `OrganizationCopilotCodeReviewPolicy`
+- 2026-11-05: Field `editable` was added to object type `OrganizationCopilotCodeReviewPolicy`
+- 2026-11-05: Field `effectiveState` was added to object type `OrganizationCopilotCodeReviewPolicy`
+- 2026-11-05: Field `managedBy` was added to object type `OrganizationCopilotCodeReviewPolicy`
+- 2026-11-05: Type `OrganizationCopilotCodeReviewPolicyConflict` was added
+- 2026-11-05: Enum value `POLICY_MANAGED_BY_ENTERPRISE` was added to enum `OrganizationCopilotCodeReviewPolicyConflict`
+- 2026-11-05: Type `OrganizationCopilotCodeReviewPolicyManager` was added
+- 2026-11-05: Enum value `ENTERPRISE` was added to enum `OrganizationCopilotCodeReviewPolicyManager`
+- 2026-11-05: Enum value `ORGANIZATION` was added to enum `OrganizationCopilotCodeReviewPolicyManager`
+- 2026-11-05: Type `OrganizationCopilotCodeReviewPolicyState` was added
+- 2026-11-05: Enum value `DISABLED` was added to enum `OrganizationCopilotCodeReviewPolicyState`
+- 2026-11-05: Enum value `ENABLED` was added to enum `OrganizationCopilotCodeReviewPolicyState`
+- 2026-11-05: Type `OrganizationCopilotCodeReviewRunnerConfiguration` was added
+- 2026-11-05: Field `allowRepositoryCustomization` was added to object type `OrganizationCopilotCodeReviewRunnerConfiguration`
+- 2026-11-05: Field `configuredBy` was added to object type `OrganizationCopilotCodeReviewRunnerConfiguration`
+- 2026-11-05: Field `runnerGroupName` was added to object type `OrganizationCopilotCodeReviewRunnerConfiguration`
+- 2026-11-05: Field `runnerLabels` was added to object type `OrganizationCopilotCodeReviewRunnerConfiguration`
+- 2026-11-05: Field `runnerType` was added to object type `OrganizationCopilotCodeReviewRunnerConfiguration`
+- 2026-11-05: Type `OrganizationCopilotCodeReviewSettings` was added
+- 2026-11-05: Field `availableReviewEfforts` was added to object type `OrganizationCopilotCodeReviewSettings`
+- 2026-11-05: Field `defaultReviewEffort` was added to object type `OrganizationCopilotCodeReviewSettings`
+- 2026-11-05: Type `OrganizationCopilotCodeReviewSettingsConflict` was added
+- 2026-11-05: Enum value `SETTING_NOT_EDITABLE` was added to enum `OrganizationCopilotCodeReviewSettingsConflict`
+- 2026-11-05: Type `RepositoryCopilotCodeReviewEffort` was added
+- 2026-11-05: Field `configured` was added to object type `RepositoryCopilotCodeReviewEffort`
+- 2026-11-05: Field `effective` was added to object type `RepositoryCopilotCodeReviewEffort`
+- 2026-11-05: Type `RepositoryCopilotCodeReviewEffortSetting` was added
+- 2026-11-05: Enum value `AUTO` was added to enum `RepositoryCopilotCodeReviewEffortSetting`
+- 2026-11-05: Enum value `BALANCED` was added to enum `RepositoryCopilotCodeReviewEffortSetting`
+- 2026-11-05: Enum value `INHERIT` was added to enum `RepositoryCopilotCodeReviewEffortSetting`
+- 2026-11-05: Enum value `LITE` was added to enum `RepositoryCopilotCodeReviewEffortSetting`
+- 2026-11-05: Enum value `MAX` was added to enum `RepositoryCopilotCodeReviewEffortSetting`
+- 2026-11-05: Type `RepositoryCopilotCodeReviewSettings` was added
+- 2026-11-05: Field `availableReviewEfforts` was added to object type `RepositoryCopilotCodeReviewSettings`
+- 2026-11-05: Field `customInstructionsEnabled` was added to object type `RepositoryCopilotCodeReviewSettings`
+- 2026-11-05: Field `mcpEnabled` was added to object type `RepositoryCopilotCodeReviewSettings`
+- 2026-11-05: Field `reviewEffort` was added to object type `RepositoryCopilotCodeReviewSettings`
+- 2026-11-05: Field `severityFilter` was added to object type `RepositoryCopilotCodeReviewSettings`
+- 2026-11-05: Type `UpdateEnterpriseCopilotCodeReviewPolicyInput` was added
+- 2026-11-05: Input field `clientMutationId` of type `String` was added to input object type `UpdateEnterpriseCopilotCodeReviewPolicyInput`
+- 2026-11-05: Input field `enterpriseId` of type `ID!` was added to input object type `UpdateEnterpriseCopilotCodeReviewPolicyInput`
+- 2026-11-05: Input field `policyState` of type `EnterpriseCopilotCodeReviewPolicyState!` was added to input object type `UpdateEnterpriseCopilotCodeReviewPolicyInput`
+- 2026-11-05: Type `UpdateEnterpriseCopilotCodeReviewPolicyPayload` was added
+- 2026-11-05: Field `clientMutationId` was added to object type `UpdateEnterpriseCopilotCodeReviewPolicyPayload`
+- 2026-11-05: Field `policy` was added to object type `UpdateEnterpriseCopilotCodeReviewPolicyPayload`
+- 2026-11-05: Type `UpdateOrganizationCopilotCodeReviewPolicyInput` was added
+- 2026-11-05: Input field `clientMutationId` of type `String` was added to input object type `UpdateOrganizationCopilotCodeReviewPolicyInput`
+- 2026-11-05: Input field `organizationId` of type `ID!` was added to input object type `UpdateOrganizationCopilotCodeReviewPolicyInput`
+- 2026-11-05: Input field `state` of type `OrganizationCopilotCodeReviewPolicyState!` was added to input object type `UpdateOrganizationCopilotCodeReviewPolicyInput`
+- 2026-11-05: Type `UpdateOrganizationCopilotCodeReviewPolicyPayload` was added
+- 2026-11-05: Field `clientMutationId` was added to object type `UpdateOrganizationCopilotCodeReviewPolicyPayload`
+- 2026-11-05: Field `conflict` was added to object type `UpdateOrganizationCopilotCodeReviewPolicyPayload`
+- 2026-11-05: Field `policy` was added to object type `UpdateOrganizationCopilotCodeReviewPolicyPayload`
+- 2026-11-05: Type `UpdateOrganizationCopilotCodeReviewRunnerConfigurationInput` was added
+- 2026-11-05: Input field `allowRepositoryCustomization` of type `Boolean` was added to input object type `UpdateOrganizationCopilotCodeReviewRunnerConfigurationInput`
+- 2026-11-05: Input field `clientMutationId` of type `String` was added to input object type `UpdateOrganizationCopilotCodeReviewRunnerConfigurationInput`
+- 2026-11-05: Input field `organizationId` of type `ID!` was added to input object type `UpdateOrganizationCopilotCodeReviewRunnerConfigurationInput`
+- 2026-11-05: Input field `runnerGroupName` of type `String` was added to input object type `UpdateOrganizationCopilotCodeReviewRunnerConfigurationInput`
+- 2026-11-05: Input field `runnerLabels` of type `[String!]` was added to input object type `UpdateOrganizationCopilotCodeReviewRunnerConfigurationInput`
+- 2026-11-05: Input field `runnerType` of type `CopilotCodeReviewRunnerType!` was added to input object type `UpdateOrganizationCopilotCodeReviewRunnerConfigurationInput`
+- 2026-11-05: Type `UpdateOrganizationCopilotCodeReviewRunnerConfigurationPayload` was added
+- 2026-11-05: Field `clientMutationId` was added to object type `UpdateOrganizationCopilotCodeReviewRunnerConfigurationPayload`
+- 2026-11-05: Field `runnerConfiguration` was added to object type `UpdateOrganizationCopilotCodeReviewRunnerConfigurationPayload`
+- 2026-11-05: Type `UpdateOrganizationCopilotCodeReviewSettingsInput` was added
+- 2026-11-05: Input field `clientMutationId` of type `String` was added to input object type `UpdateOrganizationCopilotCodeReviewSettingsInput`
+- 2026-11-05: Input field `defaultReviewEffort` of type `OrganizationCopilotCodeReviewEffortSetting` was added to input object type `UpdateOrganizationCopilotCodeReviewSettingsInput`
+- 2026-11-05: Input field `organizationId` of type `ID!` was added to input object type `UpdateOrganizationCopilotCodeReviewSettingsInput`
+- 2026-11-05: Type `UpdateOrganizationCopilotCodeReviewSettingsPayload` was added
+- 2026-11-05: Field `clientMutationId` was added to object type `UpdateOrganizationCopilotCodeReviewSettingsPayload`
+- 2026-11-05: Field `conflict` was added to object type `UpdateOrganizationCopilotCodeReviewSettingsPayload`
+- 2026-11-05: Field `settings` was added to object type `UpdateOrganizationCopilotCodeReviewSettingsPayload`
+- 2026-11-05: Type `UpdateRepositoryCopilotCodeReviewSettingsInput` was added
+- 2026-11-05: Input field `clientMutationId` of type `String` was added to input object type `UpdateRepositoryCopilotCodeReviewSettingsInput`
+- 2026-11-05: Input field `customInstructionsEnabled` of type `Boolean` was added to input object type `UpdateRepositoryCopilotCodeReviewSettingsInput`
+- 2026-11-05: Input field `mcpEnabled` of type `Boolean` was added to input object type `UpdateRepositoryCopilotCodeReviewSettingsInput`
+- 2026-11-05: Input field `repositoryId` of type `ID!` was added to input object type `UpdateRepositoryCopilotCodeReviewSettingsInput`
+- 2026-11-05: Input field `reviewEffort` of type `RepositoryCopilotCodeReviewEffortSetting` was added to input object type `UpdateRepositoryCopilotCodeReviewSettingsInput`
+- 2026-11-05: Input field `severityFilter` of type `CopilotCodeReviewSeverityFilter` was added to input object type `UpdateRepositoryCopilotCodeReviewSettingsInput`
+- 2026-11-05: Type `UpdateRepositoryCopilotCodeReviewSettingsPayload` was added
+- 2026-11-05: Field `clientMutationId` was added to object type `UpdateRepositoryCopilotCodeReviewSettingsPayload`
+- 2026-11-05: Field `settings` was added to object type `UpdateRepositoryCopilotCodeReviewSettingsPayload`
+- 2026-11-05: Field `copilotCodeReviewPolicy` was added to object type `Enterprise`
+- 2026-11-05: Field `updateEnterpriseCopilotCodeReviewPolicy` was added to object type `Mutation`
+- 2026-11-05: Argument `input: UpdateEnterpriseCopilotCodeReviewPolicyInput!` added to field `Mutation.updateEnterpriseCopilotCodeReviewPolicy`
+- 2026-11-05: Field `updateOrganizationCopilotCodeReviewPolicy` was added to object type `Mutation`
+- 2026-11-05: Argument `input: UpdateOrganizationCopilotCodeReviewPolicyInput!` added to field `Mutation.updateOrganizationCopilotCodeReviewPolicy`
+- 2026-11-05: Field `updateOrganizationCopilotCodeReviewRunnerConfiguration` was added to object type `Mutation`
+- 2026-11-05: Argument `input: UpdateOrganizationCopilotCodeReviewRunnerConfigurationInput!` added to field `Mutation.updateOrganizationCopilotCodeReviewRunnerConfiguration`
+- 2026-11-05: Field `updateOrganizationCopilotCodeReviewSettings` was added to object type `Mutation`
+- 2026-11-05: Argument `input: UpdateOrganizationCopilotCodeReviewSettingsInput!` added to field `Mutation.updateOrganizationCopilotCodeReviewSettings`
+- 2026-11-05: Field `updateRepositoryCopilotCodeReviewSettings` was added to object type `Mutation`
+- 2026-11-05: Argument `input: UpdateRepositoryCopilotCodeReviewSettingsInput!` added to field `Mutation.updateRepositoryCopilotCodeReviewSettings`
+- 2026-11-05: Field `copilotCodeReviewRunnerConfiguration` was added to object type `Organization`
+- 2026-11-05: Field `copilotCodeReviewSettings` was added to object type `Organization`
+- 2026-11-05: Field `organizationCopilotCodeReviewPolicy` was added to object type `Organization`
+- 2026-11-05: Field `repositoryCopilotCodeReviewSettings` was added to object type `Repository`
+- 2026-11-10: Type `PinnedIssueFieldOrder` was added
+- 2026-11-10: Input field `direction` of type `OrderDirection!` was added to input object type `PinnedIssueFieldOrder`
+- 2026-11-10: Input field `field` of type `PinnedIssueFieldOrderField!` was added to input object type `PinnedIssueFieldOrder`
+- 2026-11-10: Type `PinnedIssueFieldOrderField` was added
+- 2026-11-10: Enum value `POSITION` was added to enum `PinnedIssueFieldOrderField`
+- 2026-11-10: Argument `orderBy: PinnedIssueFieldOrder` (with default value) added to field `Organization.pinnedIssueFields`
+- 2026-11-11: Enum value `RESTRICTED` was added to enum `IssueFieldVisibility`
+- 2026-11-11: Field `pinnedIssueFields` was added to object type `Repository`
+- 2026-11-11: Argument `after: String` added to field `Repository.pinnedIssueFields`
+- 2026-11-11: Argument `before: String` added to field `Repository.pinnedIssueFields`
+- 2026-11-11: Argument `first: Int` added to field `Repository.pinnedIssueFields`
+- 2026-11-11: Argument `last: Int` added to field `Repository.pinnedIssueFields`
+- 2026-11-11: Argument `orderBy: PinnedIssueFieldOrder` (with default value) added to field `Repository.pinnedIssueFields`
+- 2026-11-11: Field `issueFields` was added to object type `User`
+- 2026-11-11: Argument `after: String` added to field `User.issueFields`
+- 2026-11-11: Argument `before: String` added to field `User.issueFields`
+- 2026-11-11: Argument `first: Int` added to field `User.issueFields`
+- 2026-11-11: Argument `last: Int` added to field `User.issueFields`
+- 2026-11-11: Argument `orderBy: IssueFieldOrder` (with default value) added to field `User.issueFields`
+- 2026-11-11: Field `issueTypes` was added to object type `User`
+- 2026-11-11: Argument `after: String` added to field `User.issueTypes`
+- 2026-11-11: Argument `before: String` added to field `User.issueTypes`
+- 2026-11-11: Argument `first: Int` added to field `User.issueTypes`
+- 2026-11-11: Argument `last: Int` added to field `User.issueTypes`
+- 2026-11-11: Argument `orderBy: IssueTypeOrder` (with default value) added to field `User.issueTypes`
+- 2026-11-11: Field `pinnedIssueFields` was added to object type `User`
+- 2026-11-11: Argument `after: String` added to field `User.pinnedIssueFields`
+- 2026-11-11: Argument `before: String` added to field `User.pinnedIssueFields`
+- 2026-11-11: Argument `first: Int` added to field `User.pinnedIssueFields`
+- 2026-11-11: Argument `last: Int` added to field `User.pinnedIssueFields`
+- 2026-11-11: Argument `orderBy: PinnedIssueFieldOrder` (with default value) added to field `User.pinnedIssueFields`
+- 2026-11-11: On member `IssueFieldVisibility.ORG_ONLY`:`ORG_ONLY` will be removed. Use `RESTRICTED` instead. Effective 2027-04-01.
+- 2026-11-13: Type `PlanningStatus` was added
+- 2026-11-13: `PlanningStatus` object implements `Node` interface
+- 2026-11-13: Field `category` was added to object type `PlanningStatus`
+- 2026-11-13: Field `id` was added to object type `PlanningStatus`
+- 2026-11-13: Field `name` was added to object type `PlanningStatus`
+- 2026-11-13: Type `PlanningStatusCategory` was added
+- 2026-11-13: Field `key` was added to object type `PlanningStatusCategory`
+- 2026-11-13: Field `name` was added to object type `PlanningStatusCategory`
+- 2026-11-13: Field `state` was added to object type `PlanningStatusCategory`
+- 2026-11-13: Field `stateReason` was added to object type `PlanningStatusCategory`
+- 2026-11-13: Type `PlanningStatusConnection` was added
+- 2026-11-13: Field `edges` was added to object type `PlanningStatusConnection`
+- 2026-11-13: Field `nodes` was added to object type `PlanningStatusConnection`
+- 2026-11-13: Field `pageInfo` was added to object type `PlanningStatusConnection`
+- 2026-11-13: Field `totalCount` was added to object type `PlanningStatusConnection`
+- 2026-11-13: Type `PlanningStatusEdge` was added
+- 2026-11-13: Field `cursor` was added to object type `PlanningStatusEdge`
+- 2026-11-13: Field `node` was added to object type `PlanningStatusEdge`
+- 2026-11-13: Type `SetIssueStatusInput` was added
+- 2026-11-13: Input field `clientMutationId` of type `String` was added to input object type `SetIssueStatusInput`
+- 2026-11-13: Input field `duplicateIssueId` of type `ID` was added to input object type `SetIssueStatusInput`
+- 2026-11-13: Input field `issueId` of type `ID!` was added to input object type `SetIssueStatusInput`
+- 2026-11-13: Input field `statusId` of type `ID!` was added to input object type `SetIssueStatusInput`
+- 2026-11-13: Type `SetIssueStatusPayload` was added
+- 2026-11-13: Field `clientMutationId` was added to object type `SetIssueStatusPayload`
+- 2026-11-13: Field `issue` was added to object type `SetIssueStatusPayload`
+- 2026-11-13: Enum value `AUTO` was removed from enum `CopilotCodeReviewEffort`
+- 2026-11-13: Enum value `DYNAMIC` was added to enum `CopilotCodeReviewEffort`
+- 2026-11-13: Enum value `AUTO` was removed from enum `CopilotCodeReviewEffortLevel`
+- 2026-11-13: Enum value `DYNAMIC` was added to enum `CopilotCodeReviewEffortLevel`
+- 2026-11-13: Input field `statusId` of type `ID` was added to input object type `CreateIssueInput`
+- 2026-11-13: Input field `includeStack` of type `Boolean` with default value `false` was added to input object type `DisablePullRequestAutoMergeInput`
+- 2026-11-13: Input field `includeStack` of type `Boolean` with default value `false` was added to input object type `EnablePullRequestAutoMergeInput`
+- 2026-11-13: Field `status` was added to object type `Issue`
+- 2026-11-13: Field `viewerCanSetStatus` was added to object type `Issue`
+- 2026-11-13: Field `setIssueStatus` was added to object type `Mutation`
+- 2026-11-13: Argument `input: SetIssueStatusInput!` added to field `Mutation.setIssueStatus`
+- 2026-11-13: Field `planningStatuses` was added to object type `Organization`
+- 2026-11-13: Argument `after: String` added to field `Organization.planningStatuses`
+- 2026-11-13: Argument `before: String` added to field `Organization.planningStatuses`
+- 2026-11-13: Argument `first: Int` added to field `Organization.planningStatuses`
+- 2026-11-13: Argument `last: Int` added to field `Organization.planningStatuses`
+- 2026-11-13: Enum value `AUTO` was removed from enum `OrganizationCopilotCodeReviewEffortSetting`
+- 2026-11-13: Enum value `DYNAMIC` was added to enum `OrganizationCopilotCodeReviewEffortSetting`
+- 2026-11-13: Argument `includeStack: Boolean` (with default value) added to field `PullRequest.autoMergeRequest`
+- 2026-11-13: Argument `includeStack: Boolean` (with default value) added to field `PullRequest.viewerCanDisableAutoMerge`
+- 2026-11-13: Argument `includeStack: Boolean` (with default value) added to field `PullRequest.viewerCanEnableAutoMerge`
+- 2026-11-13: Field `planningStatuses` was added to object type `Repository`
+- 2026-11-13: Argument `after: String` added to field `Repository.planningStatuses`
+- 2026-11-13: Argument `before: String` added to field `Repository.planningStatuses`
+- 2026-11-13: Argument `first: Int` added to field `Repository.planningStatuses`
+- 2026-11-13: Argument `last: Int` added to field `Repository.planningStatuses`
+- 2026-11-13: Enum value `AUTO` was removed from enum `RepositoryCopilotCodeReviewEffortSetting`
+- 2026-11-13: Enum value `DYNAMIC` was added to enum `RepositoryCopilotCodeReviewEffortSetting`
+- 2026-11-13: Input field `statusId` of type `ID` was added to input object type `UpdateIssueInput`
+- 2026-11-13: Field `planningStatuses` was added to object type `User`
+- 2026-11-13: Argument `after: String` added to field `User.planningStatuses`
+- 2026-11-13: Argument `before: String` added to field `User.planningStatuses`
+- 2026-11-13: Argument `first: Int` added to field `User.planningStatuses`
+- 2026-11-13: Argument `last: Int` added to field `User.planningStatuses`
+- 2026-11-17: Enum value `DYNAMIC` was removed from enum `CopilotCodeReviewEffort`
+- 2026-11-17: Enum value `ADAPTIVE` was added to enum `CopilotCodeReviewEffort`
+- 2026-11-17: Enum value `DYNAMIC` was removed from enum `CopilotCodeReviewEffortLevel`
+- 2026-11-17: Enum value `ADAPTIVE` was added to enum `CopilotCodeReviewEffortLevel`
+- 2026-11-17: Enum value `DYNAMIC` was removed from enum `OrganizationCopilotCodeReviewEffortSetting`
+- 2026-11-17: Enum value `ADAPTIVE` was added to enum `OrganizationCopilotCodeReviewEffortSetting`
+- 2026-11-17: Enum value `DYNAMIC` was removed from enum `RepositoryCopilotCodeReviewEffortSetting`
+- 2026-11-17: Enum value `ADAPTIVE` was added to enum `RepositoryCopilotCodeReviewEffortSetting`
+- 2026-11-17: Field `crossRepoContextEnabled` was added to object type `RepositoryCopilotCodeReviewSettings`
+- 2026-11-17: Input field `crossRepoContextEnabled` of type `Boolean` was added to input object type `UpdateRepositoryCopilotCodeReviewSettingsInput`
+- 2026-11-19: Field `resolutionReason` was added to object type `PullRequestReviewThread`
+- 2026-11-20: Type `CopilotCodeReviewSeverity` was added
+- 2026-11-20: Enum value `HIGH` was added to enum `CopilotCodeReviewSeverity`
+- 2026-11-20: Enum value `LOW` was added to enum `CopilotCodeReviewSeverity`
+- 2026-11-20: Enum value `MEDIUM` was added to enum `CopilotCodeReviewSeverity`
+- 2026-11-20: Field `copilotCodeReviewSeverity` was added to object type `PullRequestReviewComment`
+- 2026-11-25: Enum value `UNKNOWN` was added to enum `RepositoryRuleType`

@@ -12372,6 +12372,78 @@
    "specifiedByURL": null
   },
   {
+   "description": "The effort level for a Copilot code review. For more information, see [Review effort level](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#review-effort-level).",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "Copilot picks the effort for each pull request.",
+     "isDeprecated": false,
+     "name": "ADAPTIVE"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Balanced effort and depth.",
+     "isDeprecated": false,
+     "name": "BALANCED"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Lower effort, faster review.",
+     "isDeprecated": false,
+     "name": "LITE"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Highest effort, deepest review.",
+     "isDeprecated": false,
+     "name": "MAX"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "CopilotCodeReviewEffort",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "A Copilot code review effort level. For more information, see [Review effort level](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#review-effort-level).",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "Copilot picks the effort for each pull request.",
+     "isDeprecated": false,
+     "name": "ADAPTIVE"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Balanced effort and depth.",
+     "isDeprecated": false,
+     "name": "BALANCED"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Lower effort, faster review.",
+     "isDeprecated": false,
+     "name": "LITE"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Highest effort, deepest review.",
+     "isDeprecated": false,
+     "name": "MAX"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "CopilotCodeReviewEffortLevel",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
    "description": "Request Copilot code review for new pull requests automatically if the author has access to Copilot code review and AI credits.",
    "enumValues": null,
    "fields": [
@@ -12420,6 +12492,228 @@
    "interfaces": null,
    "kind": "INPUT_OBJECT",
    "name": "CopilotCodeReviewParametersInput",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The stable reason a Copilot code review request was denied or conflicted with an existing request.",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "The actor is not eligible to request Copilot code reviews.",
+     "isDeprecated": false,
+     "name": "ACTOR_INELIGIBLE"
+    },
+    {
+     "deprecationReason": null,
+     "description": "The Copilot code review reviewer app is not installed.",
+     "isDeprecated": false,
+     "name": "APP_NOT_INSTALLED"
+    },
+    {
+     "deprecationReason": null,
+     "description": "The organization providing the Copilot license is unavailable.",
+     "isDeprecated": false,
+     "name": "LICENSED_ORGANIZATION_UNAVAILABLE"
+    },
+    {
+     "deprecationReason": null,
+     "description": "The actor has no Copilot code review quota remaining.",
+     "isDeprecated": false,
+     "name": "NO_QUOTA_REMAINING"
+    },
+    {
+     "deprecationReason": null,
+     "description": "The repository is not eligible for Copilot code reviews.",
+     "isDeprecated": false,
+     "name": "REPOSITORY_INELIGIBLE"
+    },
+    {
+     "deprecationReason": null,
+     "description": "A Copilot code review request is already pending for this pull request.",
+     "isDeprecated": false,
+     "name": "REQUEST_CONFLICT"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "CopilotCodeReviewRequestReason",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Which configuration an organization's Copilot code review runner values come from.",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "The organization has saved a Copilot code review runner configuration.",
+     "isDeprecated": false,
+     "name": "CODE_REVIEW"
+    },
+    {
+     "deprecationReason": null,
+     "description": "The values are inherited from the organization's Copilot coding agent runner configuration.",
+     "isDeprecated": false,
+     "name": "CODING_AGENT"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "CopilotCodeReviewRunnerConfiguredBy",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The type of runner Copilot code review uses.",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "Runners that match the configured labels or runner group.",
+     "isDeprecated": false,
+     "name": "LABELED"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Standard GitHub-hosted runners.",
+     "isDeprecated": false,
+     "name": "STANDARD"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "CopilotCodeReviewRunnerType",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The severity Copilot code review assigned to a review comment.",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "High severity.",
+     "isDeprecated": false,
+     "name": "HIGH"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Low severity.",
+     "isDeprecated": false,
+     "name": "LOW"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Medium severity.",
+     "isDeprecated": false,
+     "name": "MEDIUM"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "CopilotCodeReviewSeverity",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Which review comment severities Copilot code review leaves out.",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "Leave out low-severity comments.",
+     "isDeprecated": false,
+     "name": "LOW"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Leave out low- and medium-severity comments.",
+     "isDeprecated": false,
+     "name": "LOW_AND_MEDIUM"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Keep every comment.",
+     "isDeprecated": false,
+     "name": "NO_FILTER"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "CopilotCodeReviewSeverityFilter",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "A validated source reported as contributing to a Copilot code review comment.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The kind of contributing source.",
+     "isDeprecated": false,
+     "name": "kind",
+     "type": "CopilotCodeReviewSourceKind!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The reported source name, or \"custom instructions\" for CUSTOM_INSTRUCTIONS. Copilot Dreaming's reviewer agent and checks skill are reported as one SKILL source named \"Copilot dreaming\".",
+     "isDeprecated": false,
+     "name": "name",
+     "type": "String!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The validated repository-relative source path, if available. Commit OIDs are not exposed.",
+     "isDeprecated": false,
+     "name": "path",
+     "type": "String"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "CopilotCodeReviewSource",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The kind of source reported as contributing to a Copilot code review comment.",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "Custom instructions.",
+     "isDeprecated": false,
+     "name": "CUSTOM_INSTRUCTIONS"
+    },
+    {
+     "deprecationReason": null,
+     "description": "An MCP server.",
+     "isDeprecated": false,
+     "name": "MCP"
+    },
+    {
+     "deprecationReason": null,
+     "description": "A skill.",
+     "isDeprecated": false,
+     "name": "SKILL"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "CopilotCodeReviewSourceKind",
    "possibleTypes": null,
    "specifiedByURL": null
   },
@@ -13596,7 +13890,7 @@
     },
     {
      "defaultValue": null,
-     "description": "The ID of the organization where the issue field will be created.",
+     "description": "The ID of the organization or user where the issue field will be created.",
      "name": "ownerId",
      "type": "ID!"
     },
@@ -13792,6 +14086,12 @@
     },
     {
      "defaultValue": null,
+     "description": "The Node ID of the planning status the issue starts in. It must be an open one listed in the owner's planningStatuses. If you don't have permission to set the status, it's ignored and the issue starts in Backlog. Issue statuses are in public preview and subject to change. They're rolling out gradually, so they might not be available in your repositories yet.",
+     "name": "statusId",
+     "type": "ID"
+    },
+    {
+     "defaultValue": null,
      "description": "The title for the issue.",
      "name": "title",
      "type": "String!"
@@ -13856,7 +14156,7 @@
     },
     {
      "defaultValue": null,
-     "description": "Whether or not the issue type is enabled on the org level",
+     "description": "Whether or not the issue type is enabled",
      "name": "isEnabled",
      "type": "Boolean!"
     },
@@ -13868,7 +14168,7 @@
     },
     {
      "defaultValue": null,
-     "description": "The ID for the organization on which the issue type is created",
+     "description": "The ID of the owner on which the issue type is created",
      "name": "ownerId",
      "type": "ID!"
     }
@@ -20209,6 +20509,12 @@
      "type": "String"
     },
     {
+     "defaultValue": "false",
+     "description": "Disable the stack auto-merge request covering this pull request. This disables auto-merge for all pull requests covered by that request.",
+     "name": "includeStack",
+     "type": "Boolean"
+    },
+    {
      "defaultValue": null,
      "description": "ID of the pull request to disable auto merge on.",
      "name": "pullRequestId",
@@ -22502,6 +22808,12 @@
      "type": "GitObjectID"
     },
     {
+     "defaultValue": "false",
+     "description": "Enable auto-merge for this pull request and any eligible pull requests below it in the stack.",
+     "name": "includeStack",
+     "type": "Boolean"
+    },
+    {
      "defaultValue": "MERGE",
      "description": "The merge method to use. If omitted, defaults to `MERGE`. NOTE: when merging with a merge queue any input value for merge method is ignored.",
      "name": "mergeMethod",
@@ -22662,6 +22974,14 @@
      "isDeprecated": false,
      "name": "billingInfo",
      "type": "EnterpriseBillingInfo"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The configured Copilot code review policy. Requires enterprise AI controls read permissions.",
+     "isDeprecated": false,
+     "name": "copilotCodeReviewPolicy",
+     "type": "EnterpriseCopilotCodeReviewPolicy"
     },
     {
      "args": [],
@@ -23608,25 +23928,25 @@
     },
     {
      "args": [],
-     "deprecationReason": null,
-     "description": "The bandwidth quota in GB for all organizations owned by the enterprise.",
-     "isDeprecated": false,
+     "deprecationReason": "Quotas based on LFS data packs have been removed. Always returns 0.",
+     "description": "The bandwidth quota in GB for all organizations owned by the enterprise. Quotas based on LFS data packs have been removed. Always returns 0.",
+     "isDeprecated": true,
      "name": "bandwidthQuota",
      "type": "Float!"
     },
     {
      "args": [],
-     "deprecationReason": null,
-     "description": "The bandwidth usage in GB for all organizations owned by the enterprise.",
-     "isDeprecated": false,
+     "deprecationReason": "LFS bandwidth usage is now reported through the REST API. Always returns 0.",
+     "description": "The bandwidth usage in GB for all organizations owned by the enterprise. LFS bandwidth usage is now reported through the REST API. Always returns 0.",
+     "isDeprecated": true,
      "name": "bandwidthUsage",
      "type": "Float!"
     },
     {
      "args": [],
-     "deprecationReason": null,
-     "description": "The bandwidth usage as a percentage of the bandwidth quota.",
-     "isDeprecated": false,
+     "deprecationReason": "Quotas based on LFS data packs have been removed. Always returns 0.",
+     "description": "The bandwidth usage as a percentage of the bandwidth quota. Quotas based on LFS data packs have been removed. Always returns 0.",
+     "isDeprecated": true,
      "name": "bandwidthUsagePercentage",
      "type": "Int!"
     },
@@ -23719,6 +24039,56 @@
    "interfaces": [],
    "kind": "OBJECT",
    "name": "EnterpriseConnection",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The enterprise's configured Copilot code review policy, not a user's effective policy.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The configured policy. Null if the enterprise has not configured a policy.",
+     "isDeprecated": false,
+     "name": "policyState",
+     "type": "EnterpriseCopilotCodeReviewPolicyState"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "EnterpriseCopilotCodeReviewPolicy",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The configured Copilot code review policy for an enterprise.",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "Organization administrators configure Copilot code review. Not supported for standalone enterprises.",
+     "isDeprecated": false,
+     "name": "CONFIGURED_BY_ORGANIZATION_ADMINS"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Copilot code review is disabled for all organizations.",
+     "isDeprecated": false,
+     "name": "DISABLED_FOR_ALL_ORGANIZATIONS"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Copilot code review is enabled for all organizations.",
+     "isDeprecated": false,
+     "name": "ENABLED_FOR_ALL_ORGANIZATIONS"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "EnterpriseCopilotCodeReviewPolicyState",
    "possibleTypes": null,
    "specifiedByURL": null
   },
@@ -32540,6 +32910,14 @@
      "type": "IssueStateReason"
     },
     {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The status of this issue, or null when it has none or issue statuses aren't available in the repository. Issue statuses are in public preview and subject to change. They're rolling out gradually, so they might not be available in your repositories yet.",
+     "isDeprecated": false,
+     "name": "status",
+     "type": "PlanningStatus"
+    },
+    {
      "args": [
       {
        "defaultValue": null,
@@ -32917,6 +33295,14 @@
      "description": "Indicates if the viewer can edit the milestone of the issue.",
      "isDeprecated": false,
      "name": "viewerCanSetMilestone",
+     "type": "Boolean!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Whether the viewer can set this issue's status. Issue statuses are in public preview and subject to change. They're rolling out gradually, so they might not be available in your repositories yet.",
+     "isDeprecated": false,
+     "name": "viewerCanSetStatus",
      "type": "Boolean!"
     },
     {
@@ -35430,15 +35816,21 @@
    "enumValues": [
     {
      "deprecationReason": null,
-     "description": "All",
+     "description": "Visible to everyone who can see the issue.",
      "isDeprecated": false,
      "name": "ALL"
     },
     {
-     "deprecationReason": null,
-     "description": "Org Only",
-     "isDeprecated": false,
+     "deprecationReason": "`ORG_ONLY` will be removed. Use `RESTRICTED` instead. Removal on 2027-04-01 UTC.",
+     "description": "Visible to members of the owning organization and, where repository context is supplied, collaborators on that repository.",
+     "isDeprecated": true,
      "name": "ORG_ONLY"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Visible to the owner and to collaborators on the repository the field is read through.",
+     "isDeprecated": false,
+     "name": "RESTRICTED"
     }
    ],
    "fields": null,
@@ -45143,6 +45535,21 @@
      "args": [
       {
        "defaultValue": null,
+       "description": "Parameters for RequestCopilotCodeReview",
+       "name": "input",
+       "type": "RequestCopilotCodeReviewInput!"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "Requests a Copilot code review.\n\nEvery call attempts to advance the Copilot code review lifecycle for the pull\nrequest: if no Copilot review has been requested yet, an initial request is created;\nif the most recent Copilot review has already completed, a new request is created\nautomatically to continue the lifecycle. If a Copilot code review request is already\npending, no new request is created and `failureReason` is `REQUEST_CONFLICT`.",
+     "isDeprecated": false,
+     "name": "requestCopilotCodeReview",
+     "type": "RequestCopilotCodeReviewPayload"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
        "description": "Parameters for RequestReviews",
        "name": "input",
        "type": "RequestReviewsInput!"
@@ -45303,6 +45710,21 @@
      "isDeprecated": false,
      "name": "setIssueFieldValue",
      "type": "SetIssueFieldValuePayload"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
+       "description": "Parameters for SetIssueStatus",
+       "name": "input",
+       "type": "SetIssueStatusInput!"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "Sets the status of an issue, closing or reopening it when the status calls for it. Issue statuses are in public preview and subject to change. They're rolling out gradually, so they might not be available in your repositories yet.",
+     "isDeprecated": false,
+     "name": "setIssueStatus",
+     "type": "SetIssueStatusPayload"
     },
     {
      "args": [
@@ -45803,6 +46225,21 @@
      "args": [
       {
        "defaultValue": null,
+       "description": "Parameters for UpdateEnterpriseCopilotCodeReviewPolicy",
+       "name": "input",
+       "type": "UpdateEnterpriseCopilotCodeReviewPolicyInput!"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "Updates an enterprise's Copilot code review policy using the existing policy propagation and notification behavior.",
+     "isDeprecated": false,
+     "name": "updateEnterpriseCopilotCodeReviewPolicy",
+     "type": "UpdateEnterpriseCopilotCodeReviewPolicyPayload"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
        "description": "Parameters for UpdateEnterpriseDefaultRepositoryPermissionSetting",
        "name": "input",
        "type": "UpdateEnterpriseDefaultRepositoryPermissionSettingInput!"
@@ -46253,6 +46690,51 @@
      "args": [
       {
        "defaultValue": null,
+       "description": "Parameters for UpdateOrganizationCopilotCodeReviewPolicy",
+       "name": "input",
+       "type": "UpdateOrganizationCopilotCodeReviewPolicyInput!"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "Updates an organization's Copilot code review policy when the enterprise delegates control to organization administrators.",
+     "isDeprecated": false,
+     "name": "updateOrganizationCopilotCodeReviewPolicy",
+     "type": "UpdateOrganizationCopilotCodeReviewPolicyPayload"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
+       "description": "Parameters for UpdateOrganizationCopilotCodeReviewRunnerConfiguration",
+       "name": "input",
+       "type": "UpdateOrganizationCopilotCodeReviewRunnerConfigurationInput!"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "Sets the runner configuration that Copilot code review uses for an organization. A LABELED runner requires at least one label or a runner group. Invalid input does not change the configuration.",
+     "isDeprecated": false,
+     "name": "updateOrganizationCopilotCodeReviewRunnerConfiguration",
+     "type": "UpdateOrganizationCopilotCodeReviewRunnerConfigurationPayload"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
+       "description": "Parameters for UpdateOrganizationCopilotCodeReviewSettings",
+       "name": "input",
+       "type": "UpdateOrganizationCopilotCodeReviewSettingsInput!"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "Updates an organization's Copilot code review settings. Omitted settings are not changed.",
+     "isDeprecated": false,
+     "name": "updateOrganizationCopilotCodeReviewSettings",
+     "type": "UpdateOrganizationCopilotCodeReviewSettingsPayload"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
        "description": "Parameters for UpdateOrganizationWebCommitSignoffSetting",
        "name": "input",
        "type": "UpdateOrganizationWebCommitSignoffSettingInput!"
@@ -46548,6 +47030,21 @@
      "isDeprecated": false,
      "name": "updateRepository",
      "type": "UpdateRepositoryPayload"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
+       "description": "Parameters for UpdateRepositoryCopilotCodeReviewSettings",
+       "name": "input",
+       "type": "UpdateRepositoryCopilotCodeReviewSettingsInput!"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "Updates a repository's Copilot code review settings. Omitted settings are not changed.",
+     "isDeprecated": false,
+     "name": "updateRepositoryCopilotCodeReviewSettings",
+     "type": "UpdateRepositoryCopilotCodeReviewSettingsPayload"
     },
     {
      "args": [
@@ -46908,6 +47405,7 @@
     "PinnedEvent",
     "PinnedIssue",
     "PinnedIssueComment",
+    "PlanningStatus",
     "PrivateRepositoryForkingDisableAuditEntry",
     "PrivateRepositoryForkingEnableAuditEntry",
     "Project",
@@ -53142,6 +53640,22 @@
     {
      "args": [],
      "deprecationReason": null,
+     "description": "The effective runner configuration that Copilot code review uses. Requires organization Copilot read permissions.",
+     "isDeprecated": false,
+     "name": "copilotCodeReviewRunnerConfiguration",
+     "type": "OrganizationCopilotCodeReviewRunnerConfiguration"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The organization's Copilot code review settings. Requires organization Copilot read permissions.",
+     "isDeprecated": false,
+     "name": "copilotCodeReviewSettings",
+     "type": "OrganizationCopilotCodeReviewSettings"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
      "description": "Identifies the date and time when the object was created.",
      "isDeprecated": false,
      "name": "createdAt",
@@ -53771,6 +54285,14 @@
      "type": "String"
     },
     {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The configured and effective Copilot code review policy. Requires organization Copilot read permissions.",
+     "isDeprecated": false,
+     "name": "organizationCopilotCodeReviewPolicy",
+     "type": "OrganizationCopilotCodeReviewPolicy"
+    },
+    {
      "args": [
       {
        "defaultValue": null,
@@ -53924,6 +54446,12 @@
        "description": "Returns the last _n_ elements from the list.",
        "name": "last",
        "type": "Int"
+      },
+      {
+       "defaultValue": "{field: POSITION, direction: ASC}",
+       "description": "The order in which to return pinned issue fields.",
+       "name": "orderBy",
+       "type": "PinnedIssueFieldOrder"
       }
      ],
      "deprecationReason": null,
@@ -53978,6 +54506,39 @@
      "isDeprecated": false,
      "name": "pinnedItemsRemaining",
      "type": "Int!"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come after the specified cursor.",
+       "name": "after",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come before the specified cursor.",
+       "name": "before",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the first _n_ elements from the list.",
+       "name": "first",
+       "type": "Int"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the last _n_ elements from the list.",
+       "name": "last",
+       "type": "Int"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "The planning statuses issues in the organization's repositories can be in, or null when issue statuses aren't available. Planning statuses are returned in display order. Issue statuses are in public preview and subject to change. They're rolling out gradually, so they might not be available in your repositories yet.",
+     "isDeprecated": false,
+     "name": "planningStatuses",
+     "type": "PlanningStatusConnection"
     },
     {
      "args": [
@@ -55465,6 +56026,308 @@
    "specifiedByURL": null
   },
   {
+   "description": "An organization's default Copilot code review effort.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The effort stored for the organization. Null if the organization inherits the default or has stored an effort that is not currently available.",
+     "isDeprecated": false,
+     "name": "configured",
+     "type": "CopilotCodeReviewEffortLevel"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Whether organization administrators can update the setting.",
+     "isDeprecated": false,
+     "name": "editable",
+     "type": "Boolean!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The effort that repositories without their own setting use. When that effort is not currently available, this reports the fallback effort instead.",
+     "isDeprecated": false,
+     "name": "effective",
+     "type": "CopilotCodeReviewEffortLevel!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The effort the organization inherits when it does not configure one: the enterprise default when one applies, otherwise GitHub's default.",
+     "isDeprecated": false,
+     "name": "githubDefault",
+     "type": "CopilotCodeReviewEffortLevel!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Whether the enterprise or the organization controls the setting.",
+     "isDeprecated": false,
+     "name": "managedBy",
+     "type": "OrganizationCopilotCodeReviewPolicyManager!"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "OrganizationCopilotCodeReviewDefaultEffort",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The default Copilot code review effort to set for an organization. For more information, see [Review effort level](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#review-effort-level).",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "Copilot picks the effort for each pull request.",
+     "isDeprecated": false,
+     "name": "ADAPTIVE"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Balanced effort and depth.",
+     "isDeprecated": false,
+     "name": "BALANCED"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Clear the organization's value so repositories inherit the default.",
+     "isDeprecated": false,
+     "name": "INHERIT"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Lower effort, faster review.",
+     "isDeprecated": false,
+     "name": "LITE"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Highest effort, deepest review.",
+     "isDeprecated": false,
+     "name": "MAX"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "OrganizationCopilotCodeReviewEffortSetting",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The organization's configured and effective Copilot code review policy.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The policy stored for the organization. Null if the organization has not configured a policy.",
+     "isDeprecated": false,
+     "name": "configuredState",
+     "type": "OrganizationCopilotCodeReviewPolicyState"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Whether organization administrators can update the policy.",
+     "isDeprecated": false,
+     "name": "editable",
+     "type": "Boolean!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The policy that applies to the organization after enterprise policy is considered.",
+     "isDeprecated": false,
+     "name": "effectiveState",
+     "type": "OrganizationCopilotCodeReviewPolicyState!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Whether the enterprise or the organization controls the policy.",
+     "isDeprecated": false,
+     "name": "managedBy",
+     "type": "OrganizationCopilotCodeReviewPolicyManager!"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "OrganizationCopilotCodeReviewPolicy",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Why an organization's Copilot code review policy was not updated.",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "The enterprise policy controls the organization's policy.",
+     "isDeprecated": false,
+     "name": "POLICY_MANAGED_BY_ENTERPRISE"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "OrganizationCopilotCodeReviewPolicyConflict",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The scope that controls an organization's Copilot code review policy.",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "The enterprise policy controls the organization's policy.",
+     "isDeprecated": false,
+     "name": "ENTERPRISE"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Organization administrators control the policy.",
+     "isDeprecated": false,
+     "name": "ORGANIZATION"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "OrganizationCopilotCodeReviewPolicyManager",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The Copilot code review policy state for an organization.",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "Copilot code review is disabled.",
+     "isDeprecated": false,
+     "name": "DISABLED"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Copilot code review is enabled.",
+     "isDeprecated": false,
+     "name": "ENABLED"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "OrganizationCopilotCodeReviewPolicyState",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The effective runner configuration that Copilot code review uses for an organization.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Whether repositories can use their own runner configuration.",
+     "isDeprecated": false,
+     "name": "allowRepositoryCustomization",
+     "type": "Boolean!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Which configuration the values come from. CODING_AGENT means they are inherited from the organization's Copilot coding agent runner configuration.",
+     "isDeprecated": false,
+     "name": "configuredBy",
+     "type": "CopilotCodeReviewRunnerConfiguredBy!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The runner group used for a labeled runner, if any.",
+     "isDeprecated": false,
+     "name": "runnerGroupName",
+     "type": "String"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The runner labels used for a labeled runner.",
+     "isDeprecated": false,
+     "name": "runnerLabels",
+     "type": "[String!]!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The type of runner.",
+     "isDeprecated": false,
+     "name": "runnerType",
+     "type": "CopilotCodeReviewRunnerType!"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "OrganizationCopilotCodeReviewRunnerConfiguration",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "An organization's Copilot code review settings.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The review efforts that can currently be set for this organization, in display order.",
+     "isDeprecated": false,
+     "name": "availableReviewEfforts",
+     "type": "[CopilotCodeReviewEffortLevel!]!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The default review effort for repositories that do not choose their own.",
+     "isDeprecated": false,
+     "name": "defaultReviewEffort",
+     "type": "OrganizationCopilotCodeReviewDefaultEffort!"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "OrganizationCopilotCodeReviewSettings",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Why an organization's Copilot code review settings were not updated.",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "The organization cannot change a submitted setting.",
+     "isDeprecated": false,
+     "name": "SETTING_NOT_EDITABLE"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "OrganizationCopilotCodeReviewSettingsConflict",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
    "description": "An edge in a connection.",
    "enumValues": null,
    "fields": [
@@ -56270,7 +57133,7 @@
    "specifiedByURL": null
   },
   {
-   "description": "Used for argument of CreateProjectV2 mutation.",
+   "description": "An organization or user that can own resources.",
    "enumValues": null,
    "fields": null,
    "inputFields": null,
@@ -59206,6 +60069,202 @@
    "specifiedByURL": null
   },
   {
+   "description": "Ordering options for pinned issue field connections.",
+   "enumValues": null,
+   "fields": null,
+   "inputFields": [
+    {
+     "defaultValue": null,
+     "description": "The ordering direction.",
+     "name": "direction",
+     "type": "OrderDirection!"
+    },
+    {
+     "defaultValue": null,
+     "description": "The field to order pinned issue fields by.",
+     "name": "field",
+     "type": "PinnedIssueFieldOrderField!"
+    }
+   ],
+   "interfaces": null,
+   "kind": "INPUT_OBJECT",
+   "name": "PinnedIssueFieldOrder",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Properties by which pinned issue fields can be ordered.",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "Order pinned issue fields by their configured pinned position.",
+     "isDeprecated": false,
+     "name": "POSITION"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "PinnedIssueFieldOrderField",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "A planning status an issue can be in. Issue statuses are in public preview and subject to change. They're rolling out gradually, so they might not be available in your repositories yet.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The category of the planning status, which decides whether the issue is open or closed.",
+     "isDeprecated": false,
+     "name": "category",
+     "type": "PlanningStatusCategory!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The Node ID of the PlanningStatus object",
+     "isDeprecated": false,
+     "name": "id",
+     "type": "ID!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The display name of the planning status.",
+     "isDeprecated": false,
+     "name": "name",
+     "type": "String!"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [
+    "Node"
+   ],
+   "kind": "OBJECT",
+   "name": "PlanningStatus",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The category of a planning status, which decides whether the issue is open or closed. Issue statuses are in public preview and subject to change. They're rolling out gradually, so they might not be available in your repositories yet.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "A stable identifier for the category, such as `backlog`, `planned`, `started`, `completed`, `not_planned` or `duplicate`. Clients should expect new keys to be added.",
+     "isDeprecated": false,
+     "name": "key",
+     "type": "String!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The display name of the category.",
+     "isDeprecated": false,
+     "name": "name",
+     "type": "String!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The state an issue in this category has.",
+     "isDeprecated": false,
+     "name": "state",
+     "type": "IssueState!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The reason a closed issue in this category was closed, or null when the category is open.",
+     "isDeprecated": false,
+     "name": "stateReason",
+     "type": "IssueStateReason"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "PlanningStatusCategory",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The connection type for PlanningStatus.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "A list of edges.",
+     "isDeprecated": false,
+     "name": "edges",
+     "type": "[PlanningStatusEdge]"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "A list of nodes.",
+     "isDeprecated": false,
+     "name": "nodes",
+     "type": "[PlanningStatus]"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Information to aid in pagination.",
+     "isDeprecated": false,
+     "name": "pageInfo",
+     "type": "PageInfo!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Identifies the total count of items in the connection.",
+     "isDeprecated": false,
+     "name": "totalCount",
+     "type": "Int!"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "PlanningStatusConnection",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "An edge in a connection.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "A cursor for use in pagination.",
+     "isDeprecated": false,
+     "name": "cursor",
+     "type": "String!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The item at the end of the edge.",
+     "isDeprecated": false,
+     "name": "node",
+     "type": "PlanningStatus"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "PlanningStatusEdge",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
    "description": "An ISO-8601 encoded UTC date string with millisecond precision.",
    "enumValues": null,
    "fields": null,
@@ -61846,7 +62905,7 @@
     {
      "args": [],
      "deprecationReason": null,
-     "description": "Returns true if this field is associated with an organization issue field",
+     "description": "Returns true if this field is associated with an issue field",
      "isDeprecated": false,
      "name": "isIssueField",
      "type": "Boolean!"
@@ -61854,7 +62913,7 @@
     {
      "args": [],
      "deprecationReason": null,
-     "description": "The organization issue field associated with this project field, if any",
+     "description": "The issue field associated with this project field, if any",
      "isDeprecated": false,
      "name": "issueField",
      "type": "IssueFields"
@@ -61933,7 +62992,7 @@
     {
      "args": [],
      "deprecationReason": null,
-     "description": "Returns true if this field is associated with an organization issue field",
+     "description": "Returns true if this field is associated with an issue field",
      "isDeprecated": false,
      "name": "isIssueField",
      "type": "Boolean!"
@@ -63971,7 +65030,7 @@
     {
      "args": [],
      "deprecationReason": null,
-     "description": "Returns true if this field is associated with an organization issue field",
+     "description": "Returns true if this field is associated with an issue field",
      "isDeprecated": false,
      "name": "isIssueField",
      "type": "Boolean!"
@@ -64176,7 +65235,7 @@
     {
      "args": [],
      "deprecationReason": null,
-     "description": "Returns true if this field is associated with an organization issue field",
+     "description": "Returns true if this field is associated with an issue field",
      "isDeprecated": false,
      "name": "isIssueField",
      "type": "Boolean!"
@@ -64184,7 +65243,7 @@
     {
      "args": [],
      "deprecationReason": null,
-     "description": "The organization issue field associated with this project field, if any",
+     "description": "The issue field associated with this project field, if any",
      "isDeprecated": false,
      "name": "issueField",
      "type": "IssueFields"
@@ -64640,7 +65699,7 @@
     {
      "args": [],
      "deprecationReason": null,
-     "description": "Returns true if this field is associated with an organization issue field",
+     "description": "Returns true if this field is associated with an issue field",
      "isDeprecated": false,
      "name": "isIssueField",
      "type": "Boolean!"
@@ -64648,7 +65707,7 @@
     {
      "args": [],
      "deprecationReason": null,
-     "description": "The organization issue field associated with this project field, if any",
+     "description": "The issue field associated with this project field, if any",
      "isDeprecated": false,
      "name": "issueField",
      "type": "IssueFields"
@@ -66603,7 +67662,14 @@
      "type": "CommentAuthorAssociation!"
     },
     {
-     "args": [],
+     "args": [
+      {
+       "defaultValue": "false",
+       "description": "Return the stack auto-merge request covering this pull request.",
+       "name": "includeStack",
+       "type": "Boolean"
+      }
+     ],
      "deprecationReason": null,
      "description": "Returns the auto-merge request object if one exists for this pull request.",
      "isDeprecated": false,
@@ -67963,7 +69029,14 @@
      "type": "Boolean!"
     },
     {
-     "args": [],
+     "args": [
+      {
+       "defaultValue": "false",
+       "description": "Check permission to disable the stack auto-merge request covering this pull request.",
+       "name": "includeStack",
+       "type": "Boolean"
+      }
+     ],
      "deprecationReason": null,
      "description": "Whether or not the viewer can disable auto-merge",
      "isDeprecated": false,
@@ -67979,7 +69052,14 @@
      "type": "Boolean!"
     },
     {
-     "args": [],
+     "args": [
+      {
+       "defaultValue": "false",
+       "description": "Check permission to request stacked auto-merge from this pull request. The client evaluates stack-wide blockers and readiness.",
+       "name": "includeStack",
+       "type": "Boolean"
+      }
+     ],
      "deprecationReason": null,
      "description": "Whether or not the viewer can enable auto-merge",
      "isDeprecated": false,
@@ -69059,6 +70139,14 @@
     {
      "args": [],
      "deprecationReason": null,
+     "description": "The persisted effective effort used to produce this Copilot code review, or null if unavailable.",
+     "isDeprecated": false,
+     "name": "copilotCodeReviewEffort",
+     "type": "CopilotCodeReviewEffort"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
      "description": "Identifies the date and time when the object was created.",
      "isDeprecated": false,
      "name": "createdAt",
@@ -69110,6 +70198,14 @@
      "description": "Check if this comment was edited and includes an edit with the creation data",
      "isDeprecated": false,
      "name": "includesCreatedEdit",
+     "type": "Boolean!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Whether this review was produced by Copilot code review. Bot authorship alone does not establish provenance.",
+     "isDeprecated": false,
+     "name": "isCopilotCodeReview",
      "type": "Boolean!"
     },
     {
@@ -69447,6 +70543,22 @@
     {
      "args": [],
      "deprecationReason": null,
+     "description": "The Copilot code review severity of this comment, or null if unavailable.",
+     "isDeprecated": false,
+     "name": "copilotCodeReviewSeverity",
+     "type": "CopilotCodeReviewSeverity"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Sources reported as contributing to this comment; may be incomplete.",
+     "isDeprecated": false,
+     "name": "copilotCodeReviewSources",
+     "type": "[CopilotCodeReviewSource!]!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
      "description": "Identifies when the comment was created.",
      "isDeprecated": false,
      "name": "createdAt",
@@ -69514,6 +70626,14 @@
      "description": "Check if this comment was edited and includes an edit with the creation data",
      "isDeprecated": false,
      "name": "includesCreatedEdit",
+     "type": "Boolean!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Whether this comment was produced by Copilot code review.",
+     "isDeprecated": false,
+     "name": "isCopilotCodeReview",
      "type": "Boolean!"
     },
     {
@@ -70316,6 +71436,14 @@
      "isDeprecated": false,
      "name": "repository",
      "type": "Repository!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The reason this thread was resolved, if one was recorded. Currently only Copilot code review threads record a reason.",
+     "isDeprecated": false,
+     "name": "resolutionReason",
+     "type": "PullRequestReviewThreadResolutionReason"
     },
     {
      "args": [],
@@ -81650,7 +82778,7 @@
       }
      ],
      "deprecationReason": null,
-     "description": "A list of the repository's issue fields, inherited from the organization",
+     "description": "A list of the repository's issue fields, inherited from the repository's owner",
      "isDeprecated": false,
      "name": "issueFields",
      "type": "IssueFieldsConnection"
@@ -82279,6 +83407,45 @@
        "description": "Returns the last _n_ elements from the list.",
        "name": "last",
        "type": "Int"
+      },
+      {
+       "defaultValue": "{field: POSITION, direction: ASC}",
+       "description": "The order in which to return pinned issue fields.",
+       "name": "orderBy",
+       "type": "PinnedIssueFieldOrder"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "An ordered list of the repository owner's issue fields pinned to issues when no type is selected.",
+     "isDeprecated": false,
+     "name": "pinnedIssueFields",
+     "type": "IssueFieldsConnection"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come after the specified cursor.",
+       "name": "after",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come before the specified cursor.",
+       "name": "before",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the first _n_ elements from the list.",
+       "name": "first",
+       "type": "Int"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the last _n_ elements from the list.",
+       "name": "last",
+       "type": "Int"
       }
      ],
      "deprecationReason": null,
@@ -82294,6 +83461,39 @@
      "isDeprecated": false,
      "name": "planFeatures",
      "type": "RepositoryPlanFeatures!"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come after the specified cursor.",
+       "name": "after",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come before the specified cursor.",
+       "name": "before",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the first _n_ elements from the list.",
+       "name": "first",
+       "type": "Int"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the last _n_ elements from the list.",
+       "name": "last",
+       "type": "Int"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "The planning statuses issues in this repository can be in, or null when issue statuses aren't available for this repository or viewer. Planning statuses are returned in display order. Issue statuses are in public preview and subject to change. They're rolling out gradually, so they might not be available in your repositories yet.",
+     "isDeprecated": false,
+     "name": "planningStatuses",
+     "type": "PlanningStatusConnection"
     },
     {
      "args": [],
@@ -82727,6 +83927,14 @@
      "isDeprecated": false,
      "name": "releases",
      "type": "ReleaseConnection!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The repository's Copilot code review settings. Requires repository administration access.",
+     "isDeprecated": false,
+     "name": "repositoryCopilotCodeReviewSettings",
+     "type": "RepositoryCopilotCodeReviewSettings"
     },
     {
      "args": [
@@ -83755,6 +84963,136 @@
    "interfaces": null,
    "kind": "ENUM",
    "name": "RepositoryContributionType",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "A repository's Copilot code review effort.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The effort stored for the repository. Null if the repository inherits its effort or has stored an effort that is not currently available.",
+     "isDeprecated": false,
+     "name": "configured",
+     "type": "CopilotCodeReviewEffortLevel"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The effort reviews use when the requester and the pull request do not choose one. When that effort is not currently available, this reports the effort reviews would use without it.",
+     "isDeprecated": false,
+     "name": "effective",
+     "type": "CopilotCodeReviewEffortLevel!"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "RepositoryCopilotCodeReviewEffort",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "The Copilot code review effort to set for a repository. For more information, see [Review effort level](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#review-effort-level).",
+   "enumValues": [
+    {
+     "deprecationReason": null,
+     "description": "Copilot picks the effort for each pull request.",
+     "isDeprecated": false,
+     "name": "ADAPTIVE"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Balanced effort and depth.",
+     "isDeprecated": false,
+     "name": "BALANCED"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Clear the repository's value so it inherits the effort from its organization, enterprise, or GitHub's default.",
+     "isDeprecated": false,
+     "name": "INHERIT"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Lower effort, faster review.",
+     "isDeprecated": false,
+     "name": "LITE"
+    },
+    {
+     "deprecationReason": null,
+     "description": "Highest effort, deepest review.",
+     "isDeprecated": false,
+     "name": "MAX"
+    }
+   ],
+   "fields": null,
+   "inputFields": null,
+   "interfaces": null,
+   "kind": "ENUM",
+   "name": "RepositoryCopilotCodeReviewEffortSetting",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "A repository's Copilot code review settings. These settings tune reviews; they do not enable Copilot code review.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The review efforts that can currently be set for this repository, in display order.",
+     "isDeprecated": false,
+     "name": "availableReviewEfforts",
+     "type": "[CopilotCodeReviewEffortLevel!]!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Whether reviews can use public repository search.",
+     "isDeprecated": false,
+     "name": "crossRepoContextEnabled",
+     "type": "Boolean!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Whether reviews use the repository's custom instructions.",
+     "isDeprecated": false,
+     "name": "customInstructionsEnabled",
+     "type": "Boolean!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Whether reviews can use MCP servers.",
+     "isDeprecated": false,
+     "name": "mcpEnabled",
+     "type": "Boolean!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The repository's review effort.",
+     "isDeprecated": false,
+     "name": "reviewEffort",
+     "type": "RepositoryCopilotCodeReviewEffort!"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Which review comment severities Copilot code review leaves out.",
+     "isDeprecated": false,
+     "name": "severityFilter",
+     "type": "CopilotCodeReviewSeverityFilter!"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "RepositoryCopilotCodeReviewSettings",
    "possibleTypes": null,
    "specifiedByURL": null
   },
@@ -85525,6 +86863,12 @@
     },
     {
      "deprecationReason": null,
+     "description": "Can read and clone this repository. Can also moderate and edit issues and manage pull requests without write access",
+     "isDeprecated": false,
+     "name": "MODERATE"
+    },
+    {
+     "deprecationReason": null,
      "description": "Can read and clone this repository. Can also open and comment on issues and pull requests",
      "isDeprecated": false,
      "name": "READ"
@@ -85536,9 +86880,9 @@
      "name": "TRIAGE"
     },
     {
-     "deprecationReason": null,
-     "description": "Can read and clone this repository. Can also manage issues and pull requests, plus additional triage abilities",
-     "isDeprecated": false,
+     "deprecationReason": "TRIAGE_PLUS has been renamed to MODERATE. Use MODERATE instead. Removal on 2027-04-01 UTC.",
+     "description": "Can read and clone this repository. Can also moderate and edit issues and manage pull requests without write access",
+     "isDeprecated": true,
      "name": "TRIAGE_PLUS"
     },
     {
@@ -86168,6 +87512,12 @@
      "description": "Tag name pattern",
      "isDeprecated": false,
      "name": "TAG_NAME_PATTERN"
+    },
+    {
+     "deprecationReason": null,
+     "description": "The rule type is unavailable in the current schema. This value cannot be used to create or update a rule.",
+     "isDeprecated": false,
+     "name": "UNKNOWN"
     },
     {
      "deprecationReason": null,
@@ -87665,6 +89015,96 @@
    "interfaces": [],
    "kind": "OBJECT",
    "name": "ReprioritizeSubIssuePayload",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Autogenerated input type of RequestCopilotCodeReview",
+   "enumValues": null,
+   "fields": null,
+   "inputFields": [
+    {
+     "defaultValue": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "defaultValue": null,
+     "description": "The Node ID of the pull request to modify.",
+     "name": "pullRequestId",
+     "type": "ID!"
+    },
+    {
+     "defaultValue": null,
+     "description": "The effort level to use for the Copilot code review. Omit to use the default effort level.",
+     "name": "reviewEffort",
+     "type": "CopilotCodeReviewEffort"
+    }
+   ],
+   "interfaces": null,
+   "kind": "INPUT_OBJECT",
+   "name": "RequestCopilotCodeReviewInput",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Autogenerated return type of RequestCopilotCodeReview.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Identifies the actor who performed the event.",
+     "isDeprecated": false,
+     "name": "actor",
+     "type": "Actor"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "isDeprecated": false,
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The stable reason the request was denied or conflicted with an existing request. Null when the request succeeded.",
+     "isDeprecated": false,
+     "name": "failureReason",
+     "type": "CopilotCodeReviewRequestReason"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The pull request that is getting requests.",
+     "isDeprecated": false,
+     "name": "pullRequest",
+     "type": "PullRequest"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The Copilot code review request that was created or is already pending. Null when the request was denied or conflicted with an existing request.",
+     "isDeprecated": false,
+     "name": "reviewRequest",
+     "type": "ReviewRequest"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Did the operation succeed?",
+     "isDeprecated": false,
+     "name": "success",
+     "type": "Boolean"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "RequestCopilotCodeReviewPayload",
    "possibleTypes": null,
    "specifiedByURL": null
   },
@@ -91011,6 +92451,70 @@
    "interfaces": [],
    "kind": "OBJECT",
    "name": "SetIssueFieldValuePayload",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Autogenerated input type of SetIssueStatus",
+   "enumValues": null,
+   "fields": null,
+   "inputFields": [
+    {
+     "defaultValue": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "defaultValue": null,
+     "description": "The ID of the issue this issue duplicates. Required when closing an issue as a duplicate.",
+     "name": "duplicateIssueId",
+     "type": "ID"
+    },
+    {
+     "defaultValue": null,
+     "description": "The ID of the issue to update.",
+     "name": "issueId",
+     "type": "ID!"
+    },
+    {
+     "defaultValue": null,
+     "description": "The ID of the planning status to set.",
+     "name": "statusId",
+     "type": "ID!"
+    }
+   ],
+   "interfaces": null,
+   "kind": "INPUT_OBJECT",
+   "name": "SetIssueStatusInput",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Autogenerated return type of SetIssueStatus.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "isDeprecated": false,
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The updated issue.",
+     "isDeprecated": false,
+     "name": "issue",
+     "type": "Issue"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "SetIssueStatusPayload",
    "possibleTypes": null,
    "specifiedByURL": null
   },
@@ -102859,6 +104363,64 @@
    "specifiedByURL": null
   },
   {
+   "description": "Autogenerated input type of UpdateEnterpriseCopilotCodeReviewPolicy",
+   "enumValues": null,
+   "fields": null,
+   "inputFields": [
+    {
+     "defaultValue": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "defaultValue": null,
+     "description": "The ID of the enterprise whose policy to update.",
+     "name": "enterpriseId",
+     "type": "ID!"
+    },
+    {
+     "defaultValue": null,
+     "description": "The policy to set. Standalone enterprises cannot delegate to organization administrators.",
+     "name": "policyState",
+     "type": "EnterpriseCopilotCodeReviewPolicyState!"
+    }
+   ],
+   "interfaces": null,
+   "kind": "INPUT_OBJECT",
+   "name": "UpdateEnterpriseCopilotCodeReviewPolicyInput",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Autogenerated return type of UpdateEnterpriseCopilotCodeReviewPolicy.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "isDeprecated": false,
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The updated enterprise policy.",
+     "isDeprecated": false,
+     "name": "policy",
+     "type": "EnterpriseCopilotCodeReviewPolicy"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "UpdateEnterpriseCopilotCodeReviewPolicyPayload",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
    "description": "Autogenerated input type of UpdateEnterpriseDefaultRepositoryPermissionSetting",
    "enumValues": null,
    "fields": null,
@@ -104563,6 +106125,12 @@
     },
     {
      "defaultValue": null,
+     "description": "The Node ID of the planning status to move the issue into. It must be one listed in the owner's planningStatuses. The planning status decides whether the issue is open or closed and why, so the issue is closed or reopened if needed. `state` or `stateInput` can also be sent, but only with the same state and close reason as the planning status, and without `suggest: true`. When the planning status closes the issue, `stateInput.rationale` is used as the close rationale, and a Duplicate planning status takes the issue it duplicates from `stateInput.duplicateIssueId`. The issue's status can't be cleared. Issue statuses are in public preview and subject to change. They're rolling out gradually, so they might not be available in your repositories yet.",
+     "name": "statusId",
+     "type": "ID"
+    },
+    {
+     "defaultValue": null,
      "description": "The title for the issue.",
      "name": "title",
      "type": "String"
@@ -104693,7 +106261,7 @@
     },
     {
      "defaultValue": null,
-     "description": "Whether or not the issue type is enabled for the organization",
+     "description": "Whether or not the issue type is enabled",
      "name": "isEnabled",
      "type": "Boolean"
     },
@@ -104935,6 +106503,214 @@
    "interfaces": [],
    "kind": "OBJECT",
    "name": "UpdateOrganizationAllowPrivateRepositoryForkingSettingPayload",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Autogenerated input type of UpdateOrganizationCopilotCodeReviewPolicy",
+   "enumValues": null,
+   "fields": null,
+   "inputFields": [
+    {
+     "defaultValue": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "defaultValue": null,
+     "description": "The ID of the organization whose policy to update.",
+     "name": "organizationId",
+     "type": "ID!"
+    },
+    {
+     "defaultValue": null,
+     "description": "The policy to set.",
+     "name": "state",
+     "type": "OrganizationCopilotCodeReviewPolicyState!"
+    }
+   ],
+   "interfaces": null,
+   "kind": "INPUT_OBJECT",
+   "name": "UpdateOrganizationCopilotCodeReviewPolicyInput",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Autogenerated return type of UpdateOrganizationCopilotCodeReviewPolicy.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "isDeprecated": false,
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Why the policy was not updated. Null if the update succeeded.",
+     "isDeprecated": false,
+     "name": "conflict",
+     "type": "OrganizationCopilotCodeReviewPolicyConflict"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The organization's current policy.",
+     "isDeprecated": false,
+     "name": "policy",
+     "type": "OrganizationCopilotCodeReviewPolicy"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "UpdateOrganizationCopilotCodeReviewPolicyPayload",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Autogenerated input type of UpdateOrganizationCopilotCodeReviewRunnerConfiguration",
+   "enumValues": null,
+   "fields": null,
+   "inputFields": [
+    {
+     "defaultValue": null,
+     "description": "Whether repositories can use their own runner configuration. When omitted, the current effective value is kept.",
+     "name": "allowRepositoryCustomization",
+     "type": "Boolean"
+    },
+    {
+     "defaultValue": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "defaultValue": null,
+     "description": "The ID of the organization whose runner configuration to set.",
+     "name": "organizationId",
+     "type": "ID!"
+    },
+    {
+     "defaultValue": null,
+     "description": "The runner group for a labeled runner.",
+     "name": "runnerGroupName",
+     "type": "String"
+    },
+    {
+     "defaultValue": null,
+     "description": "The runner labels for a labeled runner.",
+     "name": "runnerLabels",
+     "type": "[String!]"
+    },
+    {
+     "defaultValue": null,
+     "description": "The type of runner.",
+     "name": "runnerType",
+     "type": "CopilotCodeReviewRunnerType!"
+    }
+   ],
+   "interfaces": null,
+   "kind": "INPUT_OBJECT",
+   "name": "UpdateOrganizationCopilotCodeReviewRunnerConfigurationInput",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Autogenerated return type of UpdateOrganizationCopilotCodeReviewRunnerConfiguration.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "isDeprecated": false,
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The organization's updated runner configuration.",
+     "isDeprecated": false,
+     "name": "runnerConfiguration",
+     "type": "OrganizationCopilotCodeReviewRunnerConfiguration"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "UpdateOrganizationCopilotCodeReviewRunnerConfigurationPayload",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Autogenerated input type of UpdateOrganizationCopilotCodeReviewSettings",
+   "enumValues": null,
+   "fields": null,
+   "inputFields": [
+    {
+     "defaultValue": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "defaultValue": null,
+     "description": "The default review effort for repositories that do not choose their own. INHERIT clears the organization's value.",
+     "name": "defaultReviewEffort",
+     "type": "OrganizationCopilotCodeReviewEffortSetting"
+    },
+    {
+     "defaultValue": null,
+     "description": "The ID of the organization whose settings to update.",
+     "name": "organizationId",
+     "type": "ID!"
+    }
+   ],
+   "interfaces": null,
+   "kind": "INPUT_OBJECT",
+   "name": "UpdateOrganizationCopilotCodeReviewSettingsInput",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Autogenerated return type of UpdateOrganizationCopilotCodeReviewSettings.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "isDeprecated": false,
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "Why the settings were not updated. Null if the update succeeded.",
+     "isDeprecated": false,
+     "name": "conflict",
+     "type": "OrganizationCopilotCodeReviewSettingsConflict"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The organization's current settings.",
+     "isDeprecated": false,
+     "name": "settings",
+     "type": "OrganizationCopilotCodeReviewSettings"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "UpdateOrganizationCopilotCodeReviewSettingsPayload",
    "possibleTypes": null,
    "specifiedByURL": null
   },
@@ -106325,6 +108101,88 @@
    "interfaces": [],
    "kind": "OBJECT",
    "name": "UpdateRefsPayload",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Autogenerated input type of UpdateRepositoryCopilotCodeReviewSettings",
+   "enumValues": null,
+   "fields": null,
+   "inputFields": [
+    {
+     "defaultValue": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "defaultValue": null,
+     "description": "Whether reviews can use public repository search. Can only be set when the public repository search setting is available for the repository.",
+     "name": "crossRepoContextEnabled",
+     "type": "Boolean"
+    },
+    {
+     "defaultValue": null,
+     "description": "Whether reviews use the repository's custom instructions.",
+     "name": "customInstructionsEnabled",
+     "type": "Boolean"
+    },
+    {
+     "defaultValue": null,
+     "description": "Whether reviews can use MCP servers.",
+     "name": "mcpEnabled",
+     "type": "Boolean"
+    },
+    {
+     "defaultValue": null,
+     "description": "The ID of the repository whose settings to update.",
+     "name": "repositoryId",
+     "type": "ID!"
+    },
+    {
+     "defaultValue": null,
+     "description": "The review effort for the repository. INHERIT clears the repository's value.",
+     "name": "reviewEffort",
+     "type": "RepositoryCopilotCodeReviewEffortSetting"
+    },
+    {
+     "defaultValue": null,
+     "description": "Which review comment severities Copilot code review leaves out.",
+     "name": "severityFilter",
+     "type": "CopilotCodeReviewSeverityFilter"
+    }
+   ],
+   "interfaces": null,
+   "kind": "INPUT_OBJECT",
+   "name": "UpdateRepositoryCopilotCodeReviewSettingsInput",
+   "possibleTypes": null,
+   "specifiedByURL": null
+  },
+  {
+   "description": "Autogenerated return type of UpdateRepositoryCopilotCodeReviewSettings.",
+   "enumValues": null,
+   "fields": [
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "A unique identifier for the client performing the mutation.",
+     "isDeprecated": false,
+     "name": "clientMutationId",
+     "type": "String"
+    },
+    {
+     "args": [],
+     "deprecationReason": null,
+     "description": "The repository's current settings.",
+     "isDeprecated": false,
+     "name": "settings",
+     "type": "RepositoryCopilotCodeReviewSettings"
+    }
+   ],
+   "inputFields": null,
+   "interfaces": [],
+   "kind": "OBJECT",
+   "name": "UpdateRepositoryCopilotCodeReviewSettingsPayload",
    "possibleTypes": null,
    "specifiedByURL": null
   },
@@ -107802,6 +109660,84 @@
       },
       {
        "defaultValue": null,
+       "description": "Returns the first _n_ elements from the list.",
+       "name": "first",
+       "type": "Int"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the last _n_ elements from the list.",
+       "name": "last",
+       "type": "Int"
+      },
+      {
+       "defaultValue": "{field: CREATED_AT, direction: ASC}",
+       "description": "Ordering options for issue fields returned from the connection.",
+       "name": "orderBy",
+       "type": "IssueFieldOrder"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "A list of the user's issue fields",
+     "isDeprecated": false,
+     "name": "issueFields",
+     "type": "IssueFieldsConnection"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come after the specified cursor.",
+       "name": "after",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come before the specified cursor.",
+       "name": "before",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the first _n_ elements from the list.",
+       "name": "first",
+       "type": "Int"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the last _n_ elements from the list.",
+       "name": "last",
+       "type": "Int"
+      },
+      {
+       "defaultValue": "{field: CREATED_AT, direction: ASC}",
+       "description": "Ordering options for issue types returned from the connection.",
+       "name": "orderBy",
+       "type": "IssueTypeOrder"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "A list of the user's issue types",
+     "isDeprecated": false,
+     "name": "issueTypes",
+     "type": "IssueTypeConnection"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come after the specified cursor.",
+       "name": "after",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come before the specified cursor.",
+       "name": "before",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
        "description": "Filtering options for issues returned from the connection.",
        "name": "filterBy",
        "type": "IssueFilters"
@@ -108147,6 +110083,45 @@
        "type": "Int"
       },
       {
+       "defaultValue": "{field: POSITION, direction: ASC}",
+       "description": "The order in which to return pinned issue fields.",
+       "name": "orderBy",
+       "type": "PinnedIssueFieldOrder"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "An ordered list of issue fields pinned to issues when no type is selected.",
+     "isDeprecated": false,
+     "name": "pinnedIssueFields",
+     "type": "IssueFieldsConnection"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come after the specified cursor.",
+       "name": "after",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come before the specified cursor.",
+       "name": "before",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the first _n_ elements from the list.",
+       "name": "first",
+       "type": "Int"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the last _n_ elements from the list.",
+       "name": "last",
+       "type": "Int"
+      },
+      {
        "defaultValue": null,
        "description": "Filter the types of pinned items that are returned.",
        "name": "types",
@@ -108166,6 +110141,39 @@
      "isDeprecated": false,
      "name": "pinnedItemsRemaining",
      "type": "Int!"
+    },
+    {
+     "args": [
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come after the specified cursor.",
+       "name": "after",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the elements in the list that come before the specified cursor.",
+       "name": "before",
+       "type": "String"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the first _n_ elements from the list.",
+       "name": "first",
+       "type": "Int"
+      },
+      {
+       "defaultValue": null,
+       "description": "Returns the last _n_ elements from the list.",
+       "name": "last",
+       "type": "Int"
+      }
+     ],
+     "deprecationReason": null,
+     "description": "The planning statuses issues in the user's repositories can be in, or null when issue statuses aren't available. Planning statuses are returned in display order. Issue statuses are in public preview and subject to change. They're rolling out gradually, so they might not be available in your repositories yet.",
+     "isDeprecated": false,
+     "name": "planningStatuses",
+     "type": "PlanningStatusConnection"
     },
     {
      "args": [
@@ -111780,6 +113788,7 @@
     "PinnedEvent",
     "PinnedIssue",
     "PinnedIssueComment",
+    "PlanningStatus",
     "PrivateRepositoryForkingDisableAuditEntry",
     "PrivateRepositoryForkingEnableAuditEntry",
     "Project",
